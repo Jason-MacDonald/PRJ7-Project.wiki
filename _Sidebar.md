@@ -1,1 +1,1 @@
-[Journal](Journal.md)
+[Journal](/Journal.md)
