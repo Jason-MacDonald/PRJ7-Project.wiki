@@ -1,4 +1,4 @@
-<div style="text-align: center;">
+<span style="text-align: center;">
 [1](#week-one) |
 [2](#week-two) |
 [3](#week-three) |
@@ -15,7 +15,7 @@
 [14](#week-fourteen) |
 [15](#week-fifteen) |
 [16](#week-sixteen) 
-</div>
+</span>
 
 # Week One
 [back to top](#)
