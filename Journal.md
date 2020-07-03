@@ -1,5 +1,3 @@
-[1](#week-one)
-
 # Week One 
 *dd-MMM-yy*
 
