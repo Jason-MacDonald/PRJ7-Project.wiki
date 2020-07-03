@@ -1,1 +1,1 @@
-test
+[Journal](Journal.md)
