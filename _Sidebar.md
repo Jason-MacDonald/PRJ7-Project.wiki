@@ -1,3 +1,5 @@
 ### [Home](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Home)
 ### [Journal](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Journal)
-* [Journal](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Journal)
+* [Week One](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Journal)
+* [Week Two](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Journal)
+* [Week Three](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Journal)
