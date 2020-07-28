@@ -10,7 +10,9 @@ The focus for the project design is on development of a user created content pla
 
 The goal for development of the project is to introduce myself to the recently released ASP.NET Blazor feature, a web development framework using C#.
 
-The project will utilize GitHub for source control, project management, and documentation. Current project boards include:
+The project will utilize GitHub for source control, project management, and documentation. 
+
+Current GitHub project boards include:
 * Proposal Project Board
 * Journal Board
 * Report Board (sections only)
