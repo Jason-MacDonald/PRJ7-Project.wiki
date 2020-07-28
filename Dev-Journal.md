@@ -12,12 +12,11 @@ The goal for development of the project is to introduce myself to the recently r
 
 All parts of the proposal are currently in draft form. 
 
-The project will utilize GitHub for source control, project management, and documentation. Current boards include:
+The project will utilize GitHub for source control, project management, and documentation. Current project boards include:
 * Proposal Project Board
 * Journal Board
-* Development Board (initial tasks only)
 * Report Board (sections only)
-*A poster board will be created later on in the course*
+*A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course*
 
 I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
 
