@@ -10,13 +10,13 @@ The focus for the project design is on development of a user created content pla
 
 The goal for development of the project is to introduce myself to the recently released ASP.NET Blazor feature, a web development framework using C#.
 
-All parts of the proposal are currently in draft form. 
-
 The project will utilize GitHub for source control, project management, and documentation. Current project boards include:
 * Proposal Project Board
 * Journal Board
 * Report Board (sections only)
 *A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course*
+
+All parts of the proposal are currently in draft form. 
 
 I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
 
@@ -30,9 +30,12 @@ I have also contacted a third party to request permission to use his content for
 |---|---|
 |Reading / Printing Project Resources|2 hours|
 | Proposal Board|30 min|
-| Journal Board|30 min|
-| Development Board|30 min|
+| Journal Board|1 hour|
 | Report Board|30 min|
+|Proposal Draft|8 hours|
+|Permission Request|30 min|
+
+|Journal Entry|1 hour|
 
 ### Issues and Fixes
 Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
