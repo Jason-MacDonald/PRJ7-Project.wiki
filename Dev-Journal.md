@@ -14,6 +14,7 @@ The project will utilize GitHub for source control, project management, and docu
 * Proposal Project Board
 * Journal Board
 * Report Board (sections only)
+
 *A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course*
 
 All parts of the proposal are currently in draft form. 
