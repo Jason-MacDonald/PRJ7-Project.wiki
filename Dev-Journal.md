@@ -2,6 +2,15 @@
 *26th July, 2020*
 
 ### Progress
+|Task|Time|
+|---|---|
+|Reading / Printing Project Resources|2 hours|
+|Populating Task Boards||
+| Proposal Board|30 min|
+| Journal Board|30 min|
+| Development Board|30 min|
+| Report Board|30 min|
+
 Focus for the first week of PRJ7 was to gain familiarity with the course requirements, put together a project proposal, define a plan and set up my project environment.
 
 I already had a project which I was interested in developing which I created a proposal for in the RES7 course. Although there are a number  differences, the fundamental design and goals for the application itself remained the same.
@@ -19,7 +28,7 @@ The project will utilize GitHub for source control, project management, and docu
 * Report Board (sections only)
 *A poster board will be created later on in the course*
 
-I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed duringdevelopment.
+I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
 
 During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database. 
 
