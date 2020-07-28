@@ -15,8 +15,8 @@ The goal for development of the project is to introduce myself to the recently r
 The project will utilize GitHub for source control, project management, and documentation. 
 
 Initial GitHub project boards have been created which include:
-* Proposal Project Board
-* Journal Board
+* Proposal Project Board,
+* Journal Board, and
 * Report Board (sections only)
 
 *A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course.*
@@ -48,6 +48,9 @@ Unfortunately the first class for PRJ7 was cancelled, however the resources avai
 
 ### Plan for the Following Week
 Next week will focus on finalizing the proposal for submission, and beginning work on the design brief. 
+Important tasks will include:
+* Submitting the proposal, and
+* Creating the project repository.
 
 ### Notes
 Additional time has been spent conferring with other students on our projects, and also reading through official Microsoft Documentation for Blazor.
