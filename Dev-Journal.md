@@ -41,12 +41,13 @@ I have also contacted a third party to request permission to use his content for
 |Permission Request|30 min|
 |Udemy Blazor Course|3 hours|
 |Journal Entry|1 hour|
+|Total Hours||
 
 ### Issues and Fixes
 Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the proposal, otherwise the first week has been relatively smooth.
 
 ### Plan for the Following Week
-Next week will focus on finalizing the proposal for submission, and beginning work on the design brief.
+Next week will focus on finalizing the proposal for submission, and beginning work on the design brief. 
 
 ### Notes
 
