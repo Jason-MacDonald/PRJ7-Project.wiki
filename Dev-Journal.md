@@ -6,13 +6,32 @@ Focus for the first week of PRJ7 was to gain familiarity with the course require
 
 I already had a project which I was interested in developing which I created a proposal for in the RES7 course. Although there are a number  differences, the fundamental design and goals for the application itself remained the same.
 
-The focus for the project design is on development of a user created content platform where users can create table top adventures aimed at a younger or more casual gamer audience. The application itself is designed to supplement the table top experience rather than provide a digital experience.
+The focus for the project design is on development of a user created content platform where users can create table top adventures aimed at a younger or more casual gamer audience. The application itself is designed to *supplement* the table top experience rather than provide a digital experience.
 
-The goal for development of the project is to introduce myself to the recently released ASP.NET Blazor feature, a .NET web development framework using C#.
+The goal for development of the project is to introduce myself to the recently released ASP.NET Blazor feature, a web development framework using C#.
+
+All parts of the proposal are currently in draft form. 
+
+The project will utilize GitHub for source control, project management, and documentation. Current boards include:
+* Proposal Project Board
+* Journal Board
+* Development Board (initial tasks only)
+* Report Board (sections only)
+*A poster board will be created later on in the course*
+
+I currently have Visual Studio installed but may need to install further packages as needed.
+
+During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database. 
+
+My original intention was to replicate the system data management system developed during the SDV7 course, however creating a database directly from the data classes is a very interesting concept which I would like to look into.
+
+I have also contacted a third party to request permission to use his content for development and testing of the platform. This will not be released publicly, however it will potentially speed up development.
 
 ### Issues and Fixes
+Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
 
 ### Plan for the Following Week
+Next week will focus on finalizing the proposal for submission, and beginning work on the design brief.
 
 ### Notes
 
