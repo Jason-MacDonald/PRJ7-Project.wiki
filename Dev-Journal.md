@@ -12,7 +12,7 @@ The goal for development of the project is to introduce myself to the recently r
 
 The project will utilize GitHub for source control, project management, and documentation. 
 
-Current GitHub project boards include:
+Initial GitHub project boards have been created which include:
 * Proposal Project Board
 * Journal Board
 * Report Board (sections only)
