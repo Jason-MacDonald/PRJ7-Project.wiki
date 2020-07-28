@@ -36,10 +36,10 @@ Next week will focus on finalizing the proposal for submission, and beginning wo
 ### Notes
 
 ### Resources
-Official Blazor Documentation:
+* Official Blazor Documentation:
 [https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
 
-Udemy Blazor Course:
+* Udemy Blazor Course:
 [https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 
 [back to top](#)
