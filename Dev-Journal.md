@@ -51,6 +51,7 @@ Next week will focus on finalizing the proposal for submission, and beginning wo
 Important tasks will include:
 * Submitting the proposal, and
 * Creating the project repository.
+I would also like to continue working on the Udemy Blazor tutorial.
 
 ### Notes
 Additional time has been spent conferring with other students on our projects, and also reading through official Microsoft Documentation for Blazor.
