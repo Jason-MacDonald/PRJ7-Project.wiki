@@ -32,9 +32,9 @@ I have also contacted a third party to request permission to use his content for
 |Task|Time|
 |---|---|
 |Reading / Printing Project Resources|2 hours|
-| Proposal Board|30 min|
-| Journal Board|1 hour|
-| Report Board|30 min|
+|Proposal Board|30 min|
+|Journal Board|1 hour|
+|Report Board|30 min|
 |Proposal Draft|8 hours|
 |Permission Request|30 min|
 |Udemy Blazor Course|3 hours|
