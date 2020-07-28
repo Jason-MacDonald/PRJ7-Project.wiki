@@ -19,7 +19,7 @@ The project will utilize GitHub for source control, project management, and docu
 * Report Board (sections only)
 *A poster board will be created later on in the course*
 
-I currently have Visual Studio installed but may need to install further packages as needed.
+I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed duringdevelopment.
 
 During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database. 
 
@@ -36,5 +36,7 @@ Next week will focus on finalizing the proposal for submission, and beginning wo
 ### Notes
 
 ### Resources
+Official Blazor Documentation:
+[https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
 
 [back to top](#)
