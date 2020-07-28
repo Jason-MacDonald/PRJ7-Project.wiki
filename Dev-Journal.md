@@ -28,6 +28,7 @@ My original intention was to replicate the system data management system develop
 I have also contacted a third party to request permission to use his content for development and testing of the platform. This will not be released publicly, however it will potentially speed up development.
 
 <center>
+
 |Task|Time|
 |---|---|
 |Reading / Printing Project Resources|2 hours|
@@ -38,6 +39,7 @@ I have also contacted a third party to request permission to use his content for
 |Permission Request|30 min|
 |Udemy Blazor Course|3 hours|
 |Journal Entry|1 hour|
+
 </center>
 
 ### Issues and Fixes
