@@ -27,9 +27,6 @@ My original intention was to replicate the system data management system develop
 
 I have also contacted a third party to request permission to use his content for development and testing of the platform. This will not be released publicly, however it will potentially speed up development.
 
-### Issues and Fixes
-Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
-
 |Task|Time|
 |---|---|
 |Reading / Printing Project Resources|2 hours|
@@ -38,6 +35,9 @@ Unfortunately the first class for PRJ7 was cancelled, however the resources avai
 | Journal Board|30 min|
 | Development Board|30 min|
 | Report Board|30 min|
+
+### Issues and Fixes
+Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
 
 ### Plan for the Following Week
 Next week will focus on finalizing the proposal for submission, and beginning work on the design brief.
