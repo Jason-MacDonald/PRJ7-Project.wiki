@@ -17,7 +17,7 @@ Initial GitHub project boards have been created which include:
 * Journal Board
 * Report Board (sections only)
 
-*A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course*
+*A Development Board will be required after the proposal has been accepted and a Poster Board will be created later on in the course.*
 
 All parts of the proposal are currently in draft form. 
 
