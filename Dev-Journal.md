@@ -21,7 +21,7 @@ Current GitHub project boards include:
 
 All parts of the proposal are currently in draft form. 
 
-I currently have all software required installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
+I currently have all required software installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
 
 During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database. 
 
