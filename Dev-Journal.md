@@ -2,15 +2,6 @@
 *26th July, 2020*
 
 ### Progress
-|Task|Time|
-|---|---|
-|Reading / Printing Project Resources|2 hours|
-|Populating Task Boards||
-| Proposal Board|30 min|
-| Journal Board|30 min|
-| Development Board|30 min|
-| Report Board|30 min|
-
 Focus for the first week of PRJ7 was to gain familiarity with the course requirements, put together a project proposal, define a plan and set up my project environment.
 
 I already had a project which I was interested in developing which I created a proposal for in the RES7 course. Although there are a number  differences, the fundamental design and goals for the application itself remained the same.
@@ -38,6 +29,15 @@ I have also contacted a third party to request permission to use his content for
 
 ### Issues and Fixes
 Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
+
+|Task|Time|
+|---|---|
+|Reading / Printing Project Resources|2 hours|
+|Populating Task Boards||
+| Proposal Board|30 min|
+| Journal Board|30 min|
+| Development Board|30 min|
+| Report Board|30 min|
 
 ### Plan for the Following Week
 Next week will focus on finalizing the proposal for submission, and beginning work on the design brief.
