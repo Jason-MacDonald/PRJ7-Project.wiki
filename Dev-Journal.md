@@ -23,11 +23,11 @@ All parts of the proposal are currently in draft form.
 
 I currently have all required software installed including Visual Studio but may need to install further packages as needed. Additional software requirements may be revealed during development.
 
-During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database. 
+During the first week  I also hunted for resources and tutorials based around Blazor. I found a very promising Blazor course on Udemy which covers many aspects of the proposed application. 
 
-My original intention was to replicate the system data management system developed during the SDV7 course, however creating a database directly from the data classes is a very interesting concept which I would like to look into.
+One interesting tutorial in the course is how to add notation to data classes which can then be used to create a database via migration. My original intention was to replicate the data management system developed during the SDV7 course, however creating a database directly from the data classes is a very interesting concept which I would like to look into.
 
-I have also contacted a third party to request permission to use his content for development and testing of the platform. This will not be released publicly, however it will potentially speed up development.
+I have also contacted a third party to request permission to use his content for development and testing of the platform. This will not be released publicly, however it will potentially speed up development as I will be able to focus on the application rather than content.
 
 |Task|Time|
 |---|---|
@@ -41,7 +41,7 @@ I have also contacted a third party to request permission to use his content for
 |Journal Entry|1 hour|
 
 ### Issues and Fixes
-Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the project. Otherwise the first week has been relatively smooth.
+Unfortunately the first class for PRJ7 was cancelled, however the resources available through the courses blog have been more than sufficient to get underway with the proposal, otherwise the first week has been relatively smooth.
 
 ### Plan for the Following Week
 Next week will focus on finalizing the proposal for submission, and beginning work on the design brief.
