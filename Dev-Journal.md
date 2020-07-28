@@ -30,7 +30,6 @@ I have also contacted a third party to request permission to use his content for
 |Task|Time|
 |---|---|
 |Reading / Printing Project Resources|2 hours|
-|Populating Task Boards||
 | Proposal Board|30 min|
 | Journal Board|30 min|
 | Development Board|30 min|
