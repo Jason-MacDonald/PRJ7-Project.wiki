@@ -1,5 +1,18 @@
+# Week Two
+*2nd Aug, 2020*
+
+### Progress
+
+### Issues and Fixes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
+
 # Week One 
-*26th July, 2020*
+*26th Jul, 2020*
 
 ### Progress
 Focus for the first week of PRJ7 was to gain familiarity with the course requirements, put together a project proposal, define a plan and set up the project environment.
