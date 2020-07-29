@@ -56,7 +56,7 @@ Important tasks will include:
 * Submitting the proposal, 
 * Create a Project Report Skeleton, 
 * Starting the Design Brief, and
-* Creating the project repository.
+* Development Environment Setup.
 I would also like to continue working on the Udemy Blazor tutorial.
 
 ### Notes
@@ -76,24 +76,24 @@ Additional time has been spent conferring with other students on our projects, a
 
 ### Progress
 
-#### Submitting the proposal, 
+#### Proposal Submission, 
 I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. XXX
 
-#### Create a Project Report Skeleton, 
-A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding.
+#### Project Report, 
+A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
-#### Starting the Design Brief, and
+#### Design Brief
 
-#### Creating the project repository.
+#### Development Environment A repository had already been created via GitHub when I was setting up the project boards and journal. The next step was to create a local copy of the repository within visual studio and connect it to GitHub.
 
 
-I would also like to continue working on the Udemy Blazor tutorial.
+#### Udemy Blazor tutorial.
 
 |Task|Time|
 |---|---|
 |Continue Proposal draft|2 hours|
 |Create Report Skeleton|1.5 hours|
-|Design Brief||
+|Design Brief Skeleton|1.5 hours|
 |Development Environment Setup||
 |Udemy Blazor Course||
 |Journal Entry||
@@ -102,6 +102,8 @@ I would also like to continue working on the Udemy Blazor tutorial.
 ### Issues and Fixes
 
 ### Plan for the Following Week
+Next week I will be continuing with population of the design brief.
+ 
 
 ### Notes
 
