@@ -1,4 +1,3 @@
-#### Jump to Weekly Journal Entry
 [1](#Week-One)
 [2](#Week-Two)
 
