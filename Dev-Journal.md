@@ -2,21 +2,6 @@ WEEK:
 [1](#Week-One)
 [2](#Week-Two)
 
-# Week Two
-*2nd Aug, 2020*
-
-### Progress
-
-### Issues and Fixes
-
-### Plan for the Following Week
-
-### Notes
-
-### Resources
-
-[back to top](#)
-
 # Week One 
 *26th Jul, 2020*
 
@@ -81,5 +66,20 @@ Additional time has been spent conferring with other students on our projects, a
 
 * Udemy Blazor Course:
 [https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
+
+[back to top](#)
+
+# Week Two
+*2nd Aug, 2020*
+
+### Progress
+
+### Issues and Fixes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
 
 [back to top](#)
