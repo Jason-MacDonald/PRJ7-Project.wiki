@@ -53,7 +53,9 @@ Unfortunately the first class for PRJ7 was cancelled, however the resources avai
 ### Plan for the Following Week
 Next week will focus on finalizing the proposal for submission, and beginning work on the design brief. 
 Important tasks will include:
-* Submitting the proposal, and
+* Submitting the proposal, 
+* Create a Project Report Skeleton, 
+* Starting the Design Brief, and
 * Creating the project repository.
 I would also like to continue working on the Udemy Blazor tutorial.
 
@@ -71,6 +73,11 @@ Additional time has been spent conferring with other students on our projects, a
 
 # Week Two
 *2nd Aug, 2020*
+[Submit proposal]
+[Create Report Skeleton]
+[Create Project Repo]
+[Start Design Brief]
+[Blazor tutorial]
 
 ### Progress
 
