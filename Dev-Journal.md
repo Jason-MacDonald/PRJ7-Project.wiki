@@ -81,6 +81,16 @@ Additional time has been spent conferring with other students on our projects, a
 
 ### Progress
 
+* Submitting the proposal, 
+
+* Create a Project Report Skeleton, 
+
+* Starting the Design Brief, and
+
+* Creating the project repository.
+
+I would also like to continue working on the Udemy Blazor tutorial.
+
 ### Issues and Fixes
 
 ### Plan for the Following Week
