@@ -1,4 +1,4 @@
-[1](# Week One)
+[1](#Week One)
 
 # Week Two
 *2nd Aug, 2020*
