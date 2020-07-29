@@ -80,7 +80,7 @@ Additional time has been spent conferring with other students on our projects, a
 I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. XXX
 
 #### Create a Project Report Skeleton, 
-I created a skeleton report in Microsoft Word which has the report framework which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding.
+A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding.
 
 #### Starting the Design Brief, and
 
