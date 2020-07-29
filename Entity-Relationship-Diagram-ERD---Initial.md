@@ -1,1 +1,0 @@
-The following diagram illustrates the projects proposed entities and their relationships prior to development.
