@@ -73,11 +73,6 @@ Additional time has been spent conferring with other students on our projects, a
 
 # Week Two
 *2nd Aug, 2020*
-[Submit proposal]
-[Create Report Skeleton]
-[Create Project Repo]
-[Start Design Brief]
-[Blazor tutorial]
 
 ### Progress
 
