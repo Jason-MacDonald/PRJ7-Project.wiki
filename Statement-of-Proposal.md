@@ -80,7 +80,7 @@ A weekly report of progress uploaded to GitHub Wiki. Each entry will target thre
 
 Each journal will also include a general summary of activities and any additional notes or comments.
 
-#### Application Development
+##### Application Development
 The project will utilize the Waterfall Software Development Lifecycle (SDLC) in order to achieve a minimal viable product within the provided time frame. The Waterfall SDLC is a linier approach to software development which works through one phase at a time.
 
 The Waterfall Model has been selected to allow a clear definition of the project’s timeline, milestones, and provide the ability to easily measure progress. A more iterative ‘Agile’ approach could be introduced if further development is undertaken.
