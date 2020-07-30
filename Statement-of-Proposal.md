@@ -240,7 +240,7 @@ Report and Presentation	Week Thirteen
 9th Nov	NA	Presentation – 12th Nov
 
 
-Anticipated Ethical Issues
+#### Anticipated Ethical Issues
 No ethical issues are anticipated for this project.
 
 Ethical issues for public deployment of the finished product will be considered during the design of the application, such as:
@@ -248,11 +248,11 @@ Ethical issues for public deployment of the finished product will be considered 
 •	Online interaction: ensuring the online experience is a safe environment for all users.
 
 
-Statement of Ownership
+#### Statement of Ownership
 
 The documentation generated for this project will be licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
 
-CC BY-SA 4.0
+**CC BY-SA 4.0**
 
 CreativeCommons (n.d.) describes in simple English how this license allows any documentation created during the project to be both shared and adapted for any purposes if appropriate credit has been given, and the new creation is distributed under the same license.
 
@@ -261,7 +261,7 @@ The application and its parts generated for this project will be under the MIT l
 Andrew Miller, the author and publisher of The Cloud Dungeon:  The classic creative papercraft game night, has granted special permission to use content from his work to assist in development of the project.
 Copyright is retained by Andrew Miller and AndHeGames, and the content will be removed before public release or alternative arrangements are made.
  
-References
+#### References
 Apell, M. (2020). Developing Blazor Web Application Running on Microsoft Azure.
 
 Creativecommons. (n.d.). Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Retrieved 
