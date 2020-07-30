@@ -1,4 +1,4 @@
-Statement of Project Proposal
+**Statement of Project Proposal**
 
 To:	Project Committee, Nelson Marlborough Institute of Technology
 
