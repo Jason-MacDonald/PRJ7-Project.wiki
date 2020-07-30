@@ -175,8 +175,9 @@ This should have minimal impact on the project as interaction requirements are m
 #### Anticipated Timeline
 
 * The following timeline may change. 
-|Phase|Time Period|Estimated Time|Task|
-|---|---|---|---
+
+|Phase|Time|Estimated Time|Task|
+|---|---|---|---|
 |Analysis and Design Phase|||	
 ||Week One|2 hours|Read Project Resources|
 		2 hours	Populate initial Task Boards
