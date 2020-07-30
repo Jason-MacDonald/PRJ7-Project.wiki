@@ -178,7 +178,7 @@ This should have minimal impact on the project as interaction requirements are m
 
 |Phase|Time|Estimated Time|Task|
 |---|---|---|---|
-|Analysis and Design Phase|||	
+|Analysis and Design Phase|	
 ||Week One|2 hours|Read Project Resources|
 		2 hours	Populate initial Task Boards
 		10 hours	Proposal for Supervisor Approval
