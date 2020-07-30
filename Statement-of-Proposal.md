@@ -1,8 +1,13 @@
 Statement of Project Proposal
+
 To:	Project Committee, Nelson Marlborough Institute of Technology
+
 From:	Jason A. W. MacDonald
+
 Date: 	30th July 2020
+
 Major: 	Software Development
+
 Re: 	Proposal for PRJ701 Project
 ________________________________________
 
