@@ -12,7 +12,7 @@
 ________________________________________
 
 #### Project Title
-Keeping in Current: Developing a User Content Platform with ASP.NET and Blazor.
+Keeping Current: Developing a User Content Platform with ASP.NET and Blazor.
 
 #### Preferred Choice of Supervisor
 Matthias Otto is the preferred choice of supervisor. Matthias’s knowledge and experience with .NET, C#, and the Microsoft Visual Studio development environment would be an invaluable resource. Matthias’s also has a wealth of knowledge around design patterns and refactoring which ensures the code is both effective and efficient.
