@@ -175,9 +175,10 @@ This should have minimal impact on the project as interaction requirements are m
 #### Anticipated Timeline
 
 * The following timeline may change. 
-Phase	Time Period	Estimated Time	Task
-Analysis and Design Phase	Week One
-20th July	2 hours	Read Project Resources
+|Phase|Time Period|Estimated Time|Task|
+|---|---|---|---
+|Analysis and Design Phase|||	
+||Week One|2 hours|Read Project Resources|
 		2 hours	Populate initial Task Boards
 		10 hours	Proposal for Supervisor Approval
 		1 hour	Journal Entry
@@ -244,8 +245,8 @@ Report and Presentation	Week Thirteen
 No ethical issues are anticipated for this project.
 
 Ethical issues for public deployment of the finished product will be considered during the design of the application, such as:
-•	Guidance and Enforcement of appropriate content: ensuring user created content is validated against a set of rules and regulations to ensure material is appropriate for the target audience.
-•	Online interaction: ensuring the online experience is a safe environment for all users.
+* Guidance and Enforcement of appropriate content: ensuring user created content is validated against a set of rules and regulations to ensure material is appropriate for the target audience.
+* Online interaction: ensuring the online experience is a safe environment for all users.
 
 
 #### Statement of Ownership
