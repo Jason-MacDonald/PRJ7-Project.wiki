@@ -40,11 +40,11 @@ The proposed application will make use of a small sub-set of table-top gaming ru
 Players will be able to print off required resources to supplement the game such as character sheets with an area for recording basic stats (health, attack, defense and brains). The users will also be able to print off equipment and item pages which can be cut out, coloured and attached to the user’s character sheet.
 
 Content creators will be able to generate adventures by forming and connecting a range of events, including:
-* Story Event: An event which progresses the narrative of the story.
-* Decision Event: An event where players will make decisions, the outcome will be determined by the event details designed by the content creator.
-* Stat Check Event: Players are required to roll dice and make small calculations to see if they succeed or fail at a provided task and are presented with an outcome.
-* Battle Event: Enemies will have a range of stats, and an attribute. Players are able to fight an enemy by rolling dice, adding their personal value to the attribute of the opponent and see if their value is higher than the enemy’s.
-* Additional Event: Future development.
+* **Story Event:** An event which progresses the narrative of the story.
+* **Decision Event:** An event where players will make decisions, the outcome will be determined by the event details designed by the content creator.
+* **Stat Check Event:** Players are required to roll dice and make small calculations to see if they succeed or fail at a provided task and are presented with an outcome.
+* **Battle Event:** Enemies will have a range of stats, and an attribute. Players are able to fight an enemy by rolling dice, adding their personal value to the attribute of the opponent and see if their value is higher than the enemy’s.
+* **Additional Event:** Future development.
 
 Players will be able to interact with an adventure via computer or mobile device. The players will see a description of the event and choices they can make or actions they can perform. Once players resolve the requirements of the event, they can select an outcome, respond to the outcome, and move on to the next event.
 
