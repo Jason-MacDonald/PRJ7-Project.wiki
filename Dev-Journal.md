@@ -93,7 +93,7 @@ A repository had already been created via GitHub when I was setting up the proje
 
 |Task|Time|
 |---|---|
-|Continue Proposal draft|2 hours|
+|Review and Submit Proposal|3 hours|
 |Create Report Skeleton|1.5 hours|
 |Design Brief Skeleton|1.5 hours|
 |Development Environment Setup||
