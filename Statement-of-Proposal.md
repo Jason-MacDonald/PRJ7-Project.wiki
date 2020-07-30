@@ -14,21 +14,21 @@ ________________________________________
 #### Project Title
 Keeping in Current: Developing a User Content Platform with ASP.NET and Blazor.
 
-Preferred Choice of Supervisor
+#### Preferred Choice of Supervisor
 Matthias Otto is the preferred choice of supervisor. Matthias’s knowledge and experience with .NET, C#, and the Microsoft Visual Studio development environment would be an invaluable resource. Matthias’s also has a wealth of knowledge around design patterns and refactoring which ensures the code is both effective and efficient.
 
 Communication about the project with Matthias resulted in a minor shift in focus to include the development methodology, project management and time management systems used.
 
-Fundamental Project Goal
+#### Fundamental Project Goal
 To evaluate and develop a web application using Blazor, the recently released ASP.NET feature.
 
-Statement of Major
+#### Statement of Major
 The proposed project will provide further experience in foundational concepts established across a range of areas within Software Development, including front-end, back-end and database development. The project will also provide the opportunity to gain a new skills in web development using C# and Web Assembly, and management of a larger scale project. 
 
-Background
+#### Background
 Technology advances at a staggering pace. Technologies we use today could be updated, discontinued or replaced at any moment. Staying involved in technological change is important to develop applications that are current and take advantage of the progress in technology.
 
-Application
+#### Application
 The purpose of the application is to provide an online user-created content platform for Pen and Paper style adventures for children, beginners or those interested in a more casual tabletop gaming experience.
 
 Current options for tabletop gaming often involve large rulebooks, mathematical evaluations and a steep learning curve which may be daunting to newcomers and outside the reach of younger adventurers.
@@ -55,7 +55,8 @@ Nobata, Tetreult, Thomas, Mehad & Change (2016) discuss how failing to manage co
 •	sponsors and advertisers may not want to be involved with a platform that contains inappropriate content.
 
 Deployment of the application is an important part of the development process so deployment will be managed in a private manner. Further work on content management would be required before the project is publicly accessible to ensure content is handled appropriately, especially due to the expected younger audience. 
-Development
+
+#### Development
 This project will implement a range of fundamental programming design concepts and a number of technologies learned over the span of the Information Technology degree. 
 The project also endeavors to evaluate and implement Blazor. Blazor is and ASP.NET feature officially released in May of this year (2020) which ‘lets you build interactive web UIs using C# instead of JavaScript.’ (Microsoft, n.d.)
 
@@ -67,11 +68,11 @@ Newer technologies often lack the documentation and resources available for matu
 
 Official documentation can often be supplemented with additional resources such as video tutorials. These additional resources may be limited for Blazor.
 
-Project Activities
-	Task Management
+#### Project Activities
+#####Task Management
 GitHub Project Boards will be used to manage tasks for each phase of development. GitHub Project Boards allow management of tasks using a simple drag and drop to-do system. Tasks can also be automated, and issues can be raised by GitHub members. 
 
-Journal
+##### Journal
 A weekly report of progress uploaded to GitHub Wiki. Each entry will target three main areas for work completed during the previous week:
 1.	What has been accomplished.
 2.	What issues were faced, and
