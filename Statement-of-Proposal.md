@@ -178,25 +178,22 @@ This should have minimal impact on the project as interaction requirements are m
 
 |Phase|Time|Estimated Time|Task|
 |---|---|---|---|
-|Analysis and Design Phase|	
+|Analysis and Design Phase|||	
 ||Week One|2 hours|Read Project Resources|
-		2 hours	Populate initial Task Boards
-		10 hours	Proposal for Supervisor Approval
-		1 hour	Journal Entry
-	Week Two
-27th July	8 hours	Design Brief
-		4 hours	Generate GitHub Resources
-		2 hours	Revise Proposal and submit – 2nd Aug
-		1 hour	Journal Entry
-	Week Three
-3rd Aug	14 hours	Design Brief
-		1 hour	Journal Entry
-	Week Four
-10th Aug	6 hours	Wireframes
-		6 hours	Screen Shots
-		1 hour	Update Task Boards
-		1 hour	Journal Entry
-Analysis and Design Phase Complete
+|||2 hours|Populate initial Task Boards|
+|||10 hours|Proposal for Supervisor Approval|
+|||1 hour|Journal Entry|
+||Week Two|8 hours|Design Brief|
+|||4 hours|Generate GitHub Resources|
+|||2 hours|Revise Proposal and submit – 2nd Aug|
+|||1 hour|Journal Entry|
+||Week Three|14 hours|Design Brief|
+|||1 hour|Journal Entry|
+||Week Four|6 hours|Wireframes|
+|||6 hours|Screen Shots|
+|||1 hour|Update Task Boards|
+|||1 hour|Journal Entry|
+|Analysis and Design Phase Complete||||
 Analysis and Design Phase	Week Five
 17th Aug	14 hours	User Interface Development
 		1 hour	Journal Entry
