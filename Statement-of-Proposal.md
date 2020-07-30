@@ -11,7 +11,7 @@
 **Re: Proposal for PRJ701 Project**
 ________________________________________
 
-Project Title
+#### Project Title
 Keeping in Current: Developing a User Content Platform with ASP.NET and Blazor.
 
 Preferred Choice of Supervisor
