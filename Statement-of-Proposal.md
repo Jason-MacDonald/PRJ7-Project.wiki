@@ -80,7 +80,7 @@ A weekly report of progress uploaded to GitHub Wiki. Each entry will target thre
 
 Each journal will also include a general summary of activities and any additional notes or comments.
 
-Application Development
+#### Application Development
 The project will utilize the Waterfall Software Development Lifecycle (SDLC) in order to achieve a minimal viable product within the provided time frame. The Waterfall SDLC is a linier approach to software development which works through one phase at a time.
 
 The Waterfall Model has been selected to allow a clear definition of the project’s timeline, milestones, and provide the ability to easily measure progress. A more iterative ‘Agile’ approach could be introduced if further development is undertaken.
@@ -147,7 +147,7 @@ The project deliverables are:
 * Project Report: Formal summary of work undertaken for the project.
 * Project Poster: Presentation Aide.
  
-####Required Resources
+#### Required Resources
 All required resources for the project are currently available and accessible.
 
 |Hardware|Personal Laptop|
@@ -161,8 +161,7 @@ All required resources for the project are currently available and accessible.
 |Other|Internet Access|
 ||GitHub|
 
-
-Possible Limitations
+#### Possible Limitations
 No major limitations are foreseen which would have a major impact on the proposed project. 
 
 Some minor issues which could arise include:
