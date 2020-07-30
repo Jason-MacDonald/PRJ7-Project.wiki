@@ -1,14 +1,14 @@
 **Statement of Project Proposal**
 
-**To:**	        Project Committee, Nelson Marlborough Institute of Technology
+**To:** Project Committee, Nelson Marlborough Institute of Technology
 
-**From:**	Jason A. W. MacDonald
+**From:** Jason A. W. MacDonald
 
-**Date:** 	30th July 2020
+**Date:** 30th July 2020
 
-**Major:** 	Software Development
+**Major:** Software Development
 
-Re: 	Proposal for PRJ701 Project
+**Re: Proposal for PRJ701 Project**
 ________________________________________
 
 Project Title
