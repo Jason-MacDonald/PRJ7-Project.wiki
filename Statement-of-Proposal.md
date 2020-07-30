@@ -1,4 +1,4 @@
-**Statement of Project Proposal**
+#### Statement of Project Proposal
 
 **To:** Project Committee, Nelson Marlborough Institute of Technology
 
@@ -8,7 +8,7 @@
 
 **Major:** Software Development
 
-**Re: Proposal for PRJ701 Project**
+#### Re: Proposal for PRJ701 Project
 ________________________________________
 
 #### Project Title
@@ -86,13 +86,13 @@ The project will utilize the Waterfall Software Development Lifecycle (SDLC) in 
 The Waterfall Model has been selected to allow a clear definition of the project’s timeline, milestones, and provide the ability to easily measure progress. A more iterative ‘Agile’ approach could be introduced if further development is undertaken.
 The following section describes each phase of the Waterfall SDLC and the tasks that will be undertaken during each phase.
 
-	Requirement Gathering and Analysis
+##### Requirement Gathering and Analysis
 A basic Design Brief document will be generated to understand and communicate the requirements of the application.
 
-System Design
+##### System Design
 Wireframes and screen shots will be created to illustrate and document the visual design of the application.
 
-Implementation
+##### Implementation
 An iterative top down approach will be required for the project due to the limited understanding of Blazor which will be gained throughout the project. This indicates that development should initially focus on the front-end user interface before shifting focus to the database and backend server API. 
 
 Three core services can be defined for the application which include:
@@ -100,79 +100,80 @@ Three core services can be defined for the application which include:
 2.	Back-end API, and
 3.	Database
 
-Testing and Integration
+##### Testing and Integration
 The testing phase will encompass all parts of the application and include edge case testing such as input validation, concurrency within the database system and general faults and failures.
 
-Deployment
+##### Deployment
 Deployment of the project will be for testing as further development would be required before public release. 
 
-Maintenance
+##### Maintenance
 The maintenance phase is outside the scope of the project.
 
-	Report
-	A formal report covering all aspects of the project including:
-•	Project details and background,
-•	The project methodology and process,
-•	The results of the project, and
-•	A detailed summary and discussion of the project’s outcome.
+#### Report
+A formal report covering all aspects of the project including:
+* Project details and background,
+* The project methodology and process,
+* The results of the project, and
+* A detailed summary and discussion of the project’s outcome.
 
-Poster and Presentation
+#### Poster and Presentation
 A poster will be created and used as a presentation aid for poster evening. A small setup to show the finished project will also be required for the presentation.
 
-Meetings
+#### Meetings
 Weekly meetings will be held with the assigned supervisor at an agreed upon time. There are also two roundtable meetings where the project will be presented to the PRJ class.
 
-Skills Required
-Current Skills:
-•	C#, 
-•	Visual Studio Development Environment
-•	Source Control (GitHub)
-•	MS SQL Server and SQL (may not be required)
+#### Skills Required
+##### Current Skills:
+* C#, 
+* Visual Studio Development Environment
+* Source Control (GitHub)
+* MS SQL Server and SQL (may not be required)
 
-Required Skills:
-•	Blazor, Razor
-•	Image Management System
-•	Project Management
-•	Time Management
+##### Required Skills:
+* Blazor, Razor
+* Image Management System
+* Project Management
+* Time Management
 
 Features or requirements of Blazor may uncover the need for additional skills to those listed.
 
-Anticipated Outcomes
+#### Anticipated Outcomes
 The application will be a minimal viable product covering the requirements within the Design Brief. The application will provide the base mechanics to use the system locally and also deployed for testing. Further development could continue to create a fully developed online platform.
 
 The project deliverables are:
-•	Development Journal: Weekly record of progress on the project.
-•	Design Documentation: User interface design and data management.
-•	Project Deliverable: Multi-tiered application including front-end, backend and database systems. 
-•	Project Report: Formal summary of work undertaken for the project.
-•	Project Poster: Presentation Aide.
+* Development Journal: Weekly record of progress on the project.
+* Design Documentation: User interface design and data management.
+* Project Deliverable: Multi-tiered application including front-end, backend and database systems. 
+* Project Report: Formal summary of work undertaken for the project.
+* Project Poster: Presentation Aide.
  
-Required Resources
+####Required Resources
 All required resources for the project are currently available and accessible.
 
-Hardware	Personal Laptop
-Software	Microsoft Word
-	Microsoft PowerPoint
-	Microsoft One Drive
-	Google Chrome
-	Wireframe Tool
-	Visual Studio
-Other	Internet Access
-	GitHub
+|Hardware|Personal Laptop|
+|---|---|
+|Software|Microsoft Word|
+||Microsoft PowerPoint|
+||Microsoft One Drive|
+||Google Chrome|
+||Wireframe Tool|
+||Visual Studio|
+|Other|Internet Access|
+||GitHub|
 
 
 Possible Limitations
 No major limitations are foreseen which would have a major impact on the proposed project. 
 
 Some minor issues which could arise include:
-•	Finding documentation, examples or support for Blazor may be difficult.
-•	Communication with the tutor may be difficult due to the geographical location and time zone differences. 
-o	Online and digital forms of communication are available.
-•	Effects from the current worldwide epidemic may impact progress.
-o	This should have minimal impact on the project as interaction requirements are minimal.
+* Finding documentation, examples or support for Blazor may be difficult.
+* Communication with the tutor may be difficult due to the geographical location and time zone differences. 
+Online and digital forms of communication are available.
+* Effects from the current worldwide epidemic may impact progress.
+This should have minimal impact on the project as interaction requirements are minimal.
 
  
-Anticipated Timeline
+#### Anticipated Timeline
 
 * The following timeline may change. 
 Phase	Time Period	Estimated Time	Task
