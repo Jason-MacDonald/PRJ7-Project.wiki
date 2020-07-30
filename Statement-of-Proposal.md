@@ -193,50 +193,36 @@ This should have minimal impact on the project as interaction requirements are m
 |||6 hours|Screen Shots|
 |||1 hour|Update Task Boards|
 |||1 hour|Journal Entry|
-|Analysis and Design Phase Complete||||
-Analysis and Design Phase	Week Five
-17th Aug	14 hours	User Interface Development
-		1 hour	Journal Entry
-	Week Six
-24th Aug	14 hours	User Interface Development
-		1 hour	Journal Entry
-	Week Seven
-31st Aug	14 hours	User Interface Development
-		1 hour	Journal Entry
-	Week Eight
-7th Sep	14 hours	Backend Development
-		1 hour	Journal Entry
-	Week Nine
-14th Sep	14 hours	General Development
-		1 hour	Journal Entry
-Implementation Phase Complete
-Implementation Phase	Week Ten
-21st Sep	14 hours	Validation, Testing and Bug Fixing
-		1 hour	Journal Entry
-	Week Eleven
-28th Sep	14 hours	Code Analysis, Refactoring and Commenting
-		1 hour	Journal Entry
-Integration and Testing Complete
-Integration and Testing Phase	Week Twelve
-5th Oct	14 hours	Deployment
-		1 hour	Journal Entry
-Deployment Complete
-Report and Presentation	Week Thirteen
-12th Oct	14 hours	Report Draft
-		1 hour	Journal Entry
-	Week Fourteen
-19th Oct	14 hours	Final Report
-		1 hour	Journal Entry
-	Week Fifteen
-26th Oct	5 hours	Initial Poster Design
-		1 Hour	Journal Entry - Final
-		1 hour	Journal Submission – 1st Nov
-	Week Sixteen
-2nd Nov		
-		NA	Project Report Submission – 8th Nov
-		NA	Deliverables Submission – 8th Nov
-	Week Seventeen
-9th Nov	NA	Presentation – 12th Nov
+|Implementation Phase||||
+||Week Five|14 hours|User Interface Development|
+|||1 hour|Journal Entry|
+||Week Six|14 hours|User Interface Development|
+|||1 hour|Journal Entry|
+||Week Seven|14 hours|User Interface Development|
+|||1 hour|Journal Entry|
+||Week Eight|14 hours|Backend Development|
+|||1 hour|Journal Entry|
+||Week Nine|14 hours|General Development|
+|||1 hour|Journal Entry|
+|Integration and Testing|||
+||Week Ten|14 hours|Validation, Testing and Bug Fixing|
+|||1 hour|Journal Entry|
+||Week Eleven|14 hours|Code Analysis, Refactoring and Commenting|
+|||1 hour|Journal Entry|
+|Deployment|||	
+||Week Twelve|14 hours|Deployment|
+|||1 hour|Journal Entry|
+|Report and Presentation|||
+||Week Thirteen|14 hours|Report Draft|
+|||1 hour|Journal Entry|
+||Week Fourteen|14 hours|Final Report|
+|||1 hour|Journal Entry|
+||Week Fifteen|5 hours|Initial Poster Design|
+|||1 Hour|Journal Entry - Final|
+|||1 hour|Journal Submission – 1st Nov|
+||Week Sixteen|NA|Project Report Submission – 8th Nov|
+|||NA|Deliverables Submission – 8th Nov|
+||Week Seventeen|NA|Presentation – 12th Nov|
 
 
 #### Anticipated Ethical Issues
