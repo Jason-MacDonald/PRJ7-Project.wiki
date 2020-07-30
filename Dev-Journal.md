@@ -83,6 +83,7 @@ I emailed the draft proposal to my Matthias as my preferred supervisor with a re
 A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
 #### Design Brief
+A GitHub project board has been created for the design brief outlining each section that is required in the final document. 
 A Design Brief has been created in Microsoft Word which outlines all the sections that will be required to document the analysis and design phase of the project. Most of the content will be added next week with the wire frames and screen shots the following week.
 
 #### Development Environment 
@@ -95,6 +96,7 @@ A repository had already been created via GitHub when I was setting up the proje
 |---|---|
 |Review and Submit Proposal|3 hours|
 |Create Report Skeleton|1.5 hours|
+|Design Brief Board|30 mins|
 |Design Brief Skeleton|1.5 hours|
 |Development Environment Setup||
 |Udemy Blazor Course||
