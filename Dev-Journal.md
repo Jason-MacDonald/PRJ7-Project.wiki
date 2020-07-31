@@ -75,16 +75,21 @@ Additional time has been spent conferring with other students on our projects, a
 *2nd Aug, 2020*
 
 ### Progress
+The focus for week two was on working through the analysis phase of the Waterfall Software Development Life-cycle (SDLC) and submitting the proposal. 
+
+The Waterfall SDLC is a linear development methodology where a project is broken into a number of phases. Each phase is completed before moving on to the next phase. Benefits of using this approach include a clear definition of milestones and progress is easy to measure. Difficulties could arise due to the *research* portion of the project for blazor. Some of the earlier phases may not cover aspects that are revealed during the implementation phase and may need to be adjusted. 
+
+#### Design Brief
+A GitHub project board has been created for the design brief outlining each section that is required in the final document. 
+A Design Brief has been created in Microsoft Word which outlines all the sections that will be required to document the analysis and design phase of the project. I have started populating the requirements sections of the Design Brief but most of the content will be added next week with the wire frames and screen shots the following week.
 
 #### Proposal Submission, 
-I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. XXX
+I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. I was pleasantly surprised at swift and comprehensive reply. 
 
 #### Project Report, 
 A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
-#### Design Brief
-A GitHub project board has been created for the design brief outlining each section that is required in the final document. 
-A Design Brief has been created in Microsoft Word which outlines all the sections that will be required to document the analysis and design phase of the project. Most of the content will be added next week with the wire frames and screen shots the following week.
+
 
 #### Development Environment 
 A repository had already been created via GitHub when I was setting up the project boards and journal. The next step was to create a local copy of the repository within visual studio and connect it to GitHub.
