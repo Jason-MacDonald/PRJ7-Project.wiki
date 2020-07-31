@@ -88,7 +88,7 @@ I emailed the draft proposal to my Matthias as my preferred supervisor with a re
 The proposal has been submitted and I also added a copy to the project wiki [here](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Statement-of-Proposal)
 
 #### Project Report, 
-A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
+A skeleton report has been created in Microsoft Word which lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
 #### Development Environment 
 A repository had already been created via GitHub when I was setting up the project boards and journal. Creating a local copy of the repository within visual studio and connecting it to GitHub was a relatively straight forward process.
