@@ -72,6 +72,8 @@ Additional time has been spent conferring with other students on our projects, a
 
 [back to top](#)
 
+---
+
 # Week Two
 *2nd Aug, 2020*
 
@@ -127,4 +129,25 @@ Next week I will be continuing with population of the design brief. The design b
 ---
 
 # Week Two
-*2nd Aug, 2020*
+*9th Aug, 2020*
+
+### Progress
+
+|Task|Time|
+|---|---|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan Progress and Changes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
+
+[back to top](#)
+
+---
