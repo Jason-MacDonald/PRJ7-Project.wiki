@@ -91,30 +91,34 @@ The proposal has been submitted and I also added a copy to the project wiki [her
 A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
 #### Development Environment 
-A repository had already been created via GitHub when I was setting up the project boards and journal. The next step was to create a local copy of the repository within visual studio and connect it to GitHub.
+A repository had already been created via GitHub when I was setting up the project boards and journal. Creating a local copy of the repository within visual studio and connecting it to GitHub was a relatively straight forward process.
 
 #### Udemy Blazor tutorial.
+Topics covered this week included routing and using forms. Routing in Blazor is very simple to set up using page directives and the navigation manager. Forms use annotations for validation which is a very interesting system. I will go in to more detail when using these concepts in the projects application. The Udemy tutorial is turning out to be a very valuable resource and has completely relaxed my initial concerns about the difficulty of finding resources for such a new feature.
 
 |Task|Time|
 |---|---|
 |Review and Submit Proposal|3 hours|
 |Create Report Skeleton|1.5 hours|
 |Design Brief Board|30 mins|
-|Design Brief Skeleton|1.5 hours|
-|Development Environment Setup||
-|Udemy Blazor Course||
-|Journal Entry||
-|Total Hours||
+|Design Brief Skeleton and Content|3 hours|
+|Development Environment Setup|30 mins|
+|Udemy Blazor Course|6 hours|
+|Journal Entry|1.5 hours|
+|Total Hours|16 hours|
 
 ### Issues and Fixes
+No issues again this week, though I'm sure this section of my journal will start to get bigger once development begins.
 
 ### Plan for the Following Week
-Next week I will be continuing with population of the design brief.
+Next week I will be continuing with population of the design brief. The design brief contains aspects for both the analysis phase of the SDLC as well as the design phase. The focus for next week is the analysis phase with the design phase being undertaken the following week.  
+* Requirement details for design brief.
  
-
 ### Notes
 * Some of the GitHub project boards may be overkill for a solo project (porposal board, design brief board). In a group project the boards would be a valuable tool for communication and tasks and reviews could be assigned to different team members.   
 
 ### Resources
+* Udemy Blazor Course:
+[https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 
 [back to top](#)
