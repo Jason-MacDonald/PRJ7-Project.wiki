@@ -84,16 +84,14 @@ A GitHub project board has been created for the design brief outlining each sect
 A Design Brief has been created in Microsoft Word which outlines all the sections that will be required to document the analysis and design phase of the project. I have started populating the requirements sections of the Design Brief but most of the content will be added next week with the wire frames and screen shots the following week.
 
 #### Proposal Submission, 
-I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. I was pleasantly surprised at swift and comprehensive reply. 
+I emailed the draft proposal to my Matthias as my preferred supervisor with a request for feedback. I was pleasantly surprised at swift and comprehensive reply. This discussion lead to a slight shift in focus for the project to increase focus on the SDLC used and project management aspects.
+The proposal has been submitted and I also added a copy to the project wiki [here](https://github.com/Jason-MacDonald/PRJ7-Project/wiki/Statement-of-Proposal)
 
 #### Project Report, 
 A skeleton report has been created in Microsoft Word which has lists the appropriate report sections which I can add notes to as I progress through the project. This also gave me a chance to really delve into the requirements for the report and gain a better understanding of what will be needed.
 
-
-
 #### Development Environment 
 A repository had already been created via GitHub when I was setting up the project boards and journal. The next step was to create a local copy of the repository within visual studio and connect it to GitHub.
-
 
 #### Udemy Blazor tutorial.
 
@@ -115,6 +113,7 @@ Next week I will be continuing with population of the design brief.
  
 
 ### Notes
+* Some of the GitHub project boards may be overkill for a solo project (porposal board, design brief board). In a group project the boards would be a valuable tool for communication and tasks and reviews could be assigned to different team members.   
 
 ### Resources
 
