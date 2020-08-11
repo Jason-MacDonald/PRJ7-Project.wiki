@@ -2,6 +2,7 @@ WEEK:
 [1](#Week-One)
 [2](#Week-Two)
 [3](#Week-Three)
+[4](#Week-Four)
 
 # Week One 
 *26th Jul, 2020*
@@ -161,3 +162,26 @@ There are a few sections of the design brief that still need a bit more work inc
 [back to top](#)
 
 ---
+
+UNDER CONSTRUCTION
+# Week Four
+*16th Aug, 2020*
+
+### Progress
+
+|Task|Time|
+|---|---|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan Progress and Changes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
+
+[back to top](#)
