@@ -132,15 +132,22 @@ Next week I will be continuing with population of the design brief. The design b
 *9th Aug, 2020*
 
 ### Progress
+The aim for week three was to work through the analysis phase of the waterfall SDLC and document the project requirements within a design brief. The purpose of the design brief is to analyse and document project requirements to use as a guide during development. The design brief is also a helpful tool for communicating the project to others.
+
+#### Design Brief
+Some sections of the design brief have helped reveal issues or considerations that need to be made and also define what is inside and outside of the projects scope. The competitive analysis has likely been the most beneficial section which resulted in an additional focus on minimizing the learning curve for users. The project will attempt to achieve this by implementing a contextual help system. This should allow users to get the help or instructions they need when they need it, rather than having to filter through help documentation to find what they need.
+
+#### Proposal
+The outcome of the proposal submission didn't arrive until the end of the week but I continued to work on the design brief with the knowledge that changes may be required. Luckily the project got the green light and Matthias was assigned as my Supervisor for the project.
+
 
 |Task|Time|
 |---|---|
+|Design Brief|8 hours|
+|Journal Entry|1 hour|
 
 ### Issues and Fixes
 
-### Supervisor Meeting
-
-### Plan Progress and Changes
 
 ### Plan for the Following Week
 
