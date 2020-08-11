@@ -132,15 +132,15 @@ Next week I will be continuing with population of the design brief. The design b
 *9th Aug, 2020*
 
 ### Progress
-The aim for week three was to work through the analysis phase of the waterfall SDLC generate a design brief. The purpose of the design brief is to analyse and document project requirements to use as a guide during development. The design brief is also a helpful tool for communicating the project to others.
+The aim for week three was to work through the analysis phase of the waterfall SDLC and generate a design brief. The purpose of the design brief is to analyse and document project requirements to use as a guide during development. The design brief is also a helpful tool for communicating the project to others.
 
 #### Proposal
 The outcome of the proposal submission didn't arrive until the end of the week but I continued to work on the design brief with the knowledge that changes may be required. Luckily the project got the green light and Matthias was assigned as my Supervisor for the project.
 
 #### Design Brief
-The design brief has revealed a number of issues or considerations that need to be made and also defined what is inside and outside of the projects scope. 
+The design brief has revealed a number of issues or considerations that need to be made and also helped define what is inside and outside of the projects scope.
 
-The competitive analysis has likely been the most beneficial section which resulted in an additional focus on minimizing the learning curve for users. The project will attempt to achieve this by implementing a contextual help system. This should allow users to get the help or instructions they need when they need it, rather than having to filter through help documentation to find what they need.
+The competitive analysis has likely been the most beneficial section which resulted in an additional focus on minimizing the learning curve for users. The project will attempt to achieve this by implementing a contextual help system which should allow users to view help or information when they need it, rather than having to filter through help documentation.
 
 |Task|Time|
 |---|---|
@@ -148,13 +148,13 @@ The competitive analysis has likely been the most beneficial section which resul
 |Journal Entry|1 hour|
 
 ### Issues and Fixes
-
+I was unwell over the weekend so wasn't able to complete as much of the design brief as I had hoped. I started looking into visual paradigms wire-frame tool as it required a little less concentration and would be required the following week. 
 
 ### Plan for the Following Week
-
-### Notes
-
-### Resources
+There are a few sections of the design brief that still need a bit more work including the scenarios and metaphor section. The focus can then shift to the visual design of the user interface.
+* Finish Design Brief
+* Wire-frames
+* Mock-ups
 
 [back to top](#)
 
