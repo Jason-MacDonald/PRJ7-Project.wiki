@@ -128,7 +128,7 @@ Next week I will be continuing with population of the design brief. The design b
 
 ---
 
-# Week Three - Under Construction
+# Week Three
 *9th Aug, 2020*
 
 ### Progress
