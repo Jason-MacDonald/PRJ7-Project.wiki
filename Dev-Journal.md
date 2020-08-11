@@ -145,6 +145,7 @@ The competitive analysis has likely been the most beneficial section which resul
 |Task|Time|
 |---|---|
 |Design Brief|8 hours|
+|Wire-frames|2 hours|
 |Journal Entry|1 hour|
 
 ### Issues and Fixes
