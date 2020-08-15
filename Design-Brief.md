@@ -1,4 +1,4 @@
-This is a .md version of the Design Brief.
+This is a .md version of the Design Brief available for download [here](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Design%20Brief.docx) in .docx 
 
 |Contents||
 |---|---|
