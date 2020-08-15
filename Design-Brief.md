@@ -252,7 +252,7 @@ Most aspects are outside the scope of this project but should be considered for 
 The competitive analysis revealed there is a range of learning curves for each system. The project will focus on minimizing this curve by providing contextual help when and where it might be required. Examples include pop up and hover information and expandable help details for both creating and playing through adventures.
  
 #### 6. Site Content
-#####6.1. Content Grouping and Labeling
+##### 6.1. Content Grouping and Labeling
 The initial application will contain three main content groups, adventures, projects and accounts.
 
 ###### 6.1.1. Adventures
@@ -298,207 +298,29 @@ The functional requirements revealed are relatively standard for a web applicati
 - - Adventures
 - - - Adventure (Play)
 - - My Library
-- - -Adventure (Play)
+- - - Adventure (Play)
 - - My Projects
-	Create / Edit Project
-•	Create / Edit Chapter
-o	Create / Edit Link
-o	Login / Register
-	Account
-8.2.	Architectural Blueprints
+- - - Create / Edit Project
+- - - Create / Edit Chapter
+- - - Create / Edit Link
+- - Login / Register
+- - -Account
+
+##### 8.2. Architectural Blueprints
 The diagram below illustrates a high-level view of the applications architecture. The application uses a very flat architecture with exception of the Project section. Content creation is separated into cascading sections which allows creators to focus on one aspect at a time and enables implementation of contextual help at each level.
+
+The following diagram also includes the components that will be required for each ‘page’. This reveals several components which could be reused throughout the application, including:
+* Filters,
+* Galleries,
+* Pagination, and
+* Generic Lists.
  
+*The grey background indicates the component uses a form.*
  
-
-       The following diagram also includes the components that will be required for each ‘page’. This reveals several components which could be reused throughout the application, including:
-•	Filters,
-•	Galleries,
-•	Pagination, and
-•	Generic Lists.
- 
-The grey background indicates the component uses a form.
-
-	
-
-
-
+#### 9. Visual Design
+> see project document
  
-9.	Visual Design
-9.1.	Wireframes
-9.1.1.	Main Layout
- 
- 
-9.1.2.	Adventures
- 
-
-Genre	Examples: Sci-Fi, Fantasy
-Sort By	Examples: Latest, Oldest
-Play	IF user is logged in THEN
-    IF adventure is in library THEN
-        GOTO ADVENTURE
-    ELSE
-        add adventure to library
-        GOTO ADVENTURE
-    ENDIF
-ELSE
-    prompt user to login
-    IF user skips login THEN
-        GOTO ADVENTURE (No saving)
-    ENDIF
-ENDIF
-Add To Library	IF user is logged in THEN
-    IF adventure is in library THEN
-        tell user adventure is in library
-    ELSE
-        add adventure to library
-ELSE
-    prompt user to login
-ENDIF
-
-
-
- 
-9.1.3.	My Library
- 
-
-Genre	Examples: Sci-Fi, Fantasy
-Sort By	Examples: Latest, Oldest
-Play	GOTO ADVENTURE
-Remove from Library	prompt user to confirm removing adventure from library
-IF confirmed THEN
-    Remove adventure form library
-ENDIF
-
- 
-9.1.4.	My Projects
- 
-Status	Examples: all, released, unreleased
-Sort By	Examples: Latest, Oldest
-Create Project	GOTO PROJECT
-Play	GOTO ADVENTURE
-Edit	GOTO PROJECT
-Remove from Library	(delete button not shown in wireframe)
-prompt user to confirm removing adventure from library
-IF confirmed THEN
-    Remove adventure form library
-ENDIF
-
-
-
- 
-9.1.5.	Project
- 
-Data	Type	Validation	Example	Notes
-Project Name
-(Title)	String	3 – 100 char	‘The Cloud Dungeon’	
-Main Image
-(Image)	String	TBD	/somewhere/img01	Address for the stored image.
-Further research required.
-Project Description
-(Description)	String	TBD	[see below*]	Requires markdown.
-Further research required.
-Resource Files
-(ResourceList)	String	TBD	/somewhere/res01	List of addresses for the stored images.
-Further research required.
-* 
-Into the Clouds
-You and your fellow greedy friends are about to set out on an adventure in a cloud dungeon. The long-dead queen of the cloud kingdom, Tyrannie, store all of her wealth and riches in the cloud dungeon. 
-She devised  chemical process for thickening and stabilizing the clouds leading to the ability to build a country in the sky.
-That country is now called the yonder, and you’re headed there to seek your fortune. Good for you.
-
-Choose File (Main Image)	open file explorer for file upload
-Chapter (n)	GOTO CHAPTER
-Create New Chapter	GOTO CHAPTER
-Remove File	IF file is selected THEN
-    prompt user to confirm removing file from resource list
-    IF confirmed THEN
-        remove file from resources list
-    ENDIF
-ELSE
-    tell user no file selected
-ENDIF
-
-Add File	open file explorer for file upload
-?	display contextual help
- 
-9.1.6.	Chapter
- 
-Data	Type	Validation	Example	Notes
-Chapter Title
-(Title)	String	3 – 30 char	‘Cloud Nine’	
-Image
-(Image)	String	TBD	/somewhere/img01	Address for the stored image.
-Further research required.
-Chapter Description
-(Description)	String	TBD	[see below*]	Requires markdown.
-Further research required.
-Event Details
-(EventDetails)	String	TBD	[see below**]	Further research required.
-Help Details
-(HelpDetails)	String	TBD	[see below***]	Further research required.
-
-*
-The evil queen built the cloud dungeon primarily as a revenue-generating operation.
-
-Basically, the cloud dungeon was a massive, massive, tourist trap.
-
-The town that grew around the dungeon was named, optimistically, Cloud 9. Sadly, as the Cloud 9 dungeon lost hordes of tourists to a new line of fancy digital dungeons, Cloud 9 was ruined, leaving the townspeople poor.
-
-It’s a cheerful place.
-
-**
-When you select and pay for a weapon, add to your stats, writing the new total in the next open box. You may carry as many weapons as you want, but you must find a way to glue / tape them to your character sheet.
-
-***
-If you can’t agree on a team decision, assign a number to each choice and roll a die to determine the course of action. Or just compromise.
-
-Choose File (Main Image)	open file explorer for file upload
-[Links] (n)	GOTO CHAPTER
-Create New Link	GOTO LINK
-?	display contextual help
-9.1.7.	Links
- 
-
-Data	Type	Validation	Example	Notes
-Link Description
-(Description) 	String	2 – 50 char	‘Continue’	Text displayed on the link button.
-Target Chapter
-(Target)	int	Automatically assigned.	3	Uses the primary key of a chapter.
-
-Chapter (n)	add chapter primary key to links target chapter
-?	display contextual help
- 
-9.1.8.	Adventure
- 
-[Link] (n)	navigate to chapter
-?	display contextual help
-
-
-
- 
-9.1.9.	Login / Register
- 
-
-Data	Type	Validation	Example	Notes
-Username
-(email) 	String	2 – 100 char
-Email format	someone@email.com	Future work could allow a username or email to be used.
-Password	String	8 – 100 char	Th!s!s@T3rr1BleP@ssw0rd	
-
-Create Free Account	change to register functionality (or login functionality)
-Cancel	close modal
-Login / Register	login
-
- 
-9.1.10.	Account
- 
-
-
-
- 
-9.2.	Mock-ups
- 
-10.	Updates
+#### 10. Updates
 Back buttons
 Navigation buttons to go back need to be implemented in several areas. This will require a cancel option and a save and close option.
 	
