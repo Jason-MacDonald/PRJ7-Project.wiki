@@ -2,64 +2,18 @@
 ### Jason A. W. MacDonald
 ### Nelson Marlborough Institute of Technology
 
-|Contents|||||
-|---|---|---|---|---|
-|1.|||Executive Summary|3|
-|2.|||Introduction|4|
-|3.|||User Requirements|5|
-||3.1.||General Functionality|5|
-||3.2.||Section Specific Functionality|5|
-|||3.2.1.|Account Management|5|
-|||3.2.2.|Adventure Gallery|5|
-|||3.2.3.|Adventure Library|5|
-|||3.2.4.|Adventures|5|
-|||3.2.5.|Events|5|
-|||3.2.6.|Links|5|
-|||3.2.7.|Adventure Play|5|
-||3.3.||User Requirement Summary|6|
-|4.|||Site Goals|6|
-||4.1.||Purpose|6|
-||4.2.||Short Term Goals|6|
-||4.3.||Long Term Goals|6|
-||4.4.||Site Goals Summary|6|
-|5.|||User Experience|6|
-||5.1.||Audience Definition|6|
-|||5.1.1.|Content Creators|6|
-|||5.1.2.|Adventurers|6|
-||5.2.||Scenarios|7|
-||5.3.||Competitive Analysis|9|
-|||5.3.1.|Chooseyourstory.com|9|
-|||5.3.2.|Squiffy and Quest|10|
-|||5.3.3.|Twine|11|
-||5.4.||Competitive Analysis Summary|11|
-|6.|||Site Content|12|
-||6.1.||Content Grouping and Labeling|12|
-|||6.1.1.|Adventures|12|
-|||6.1.2.|Projects|12|
-|||6.1.3.|Account|12|
-|7.|||Functional Requirements|12|
-||7.1.||Frontend|12|
-||7.2.||Backend|12|
-||7.3.||Database|12|
-||7.4.||Other|12|
-||7.5.||Functional Requirement Summary|12|
-|8.|||Site Structure|13|
-||8.1.||Site Structure Listing|13|
-||8.2.||Architectural Blueprints|13|
-|9.|||Visual Design|15|
-||9.1.||Wireframes|15|
-|||9.1.1.|Main Layout|15|
-|||9.1.2.|Adventures|16|
-|||9.1.3.|My Library|17|
-|||9.1.4.|My Projects|18|
-|||9.1.5.|Project|19|
-|||9.1.6.|Chapter|20|
-|||9.1.7.|Links|21|
-|||9.1.8.|Adventure|22|
-|||9.1.9.|Login / Register|23|
-|||9.1.10.|Account|24|
-||9.2.||Mock-ups|25|
-|10.|||Updates|26|
+|Contents||
+|---|---|
+|1.|[Executive Summary](1.-Executive-Summary)|
+|2.|[Introduction](2.-Introduction)|
+|3.|[User Requirements](#3.-User-Requirements)|
+|4.|[Site Goals](#4.-Site-Goals)|
+|5.|[User Experience](#5.-User-Experience)|
+|6.|[Site Content](#6.-Site-Content)|
+|7.|[Functional Requirements](#7.-Functional-Requirements)|
+|8.|[Site Structure](#8.-Site-Structure)|
+|9.|[Visual Design](#9.-Visual-Design)|
+|10.|[Updates](#10.-Updates)|
  
 ### 1. Executive Summary
 
