@@ -1,3 +1,5 @@
+This is a .md version of the Design Brief.
+
 |Contents||
 |---|---|
 |1.|[Executive Summary](#Executive-Summary)|
