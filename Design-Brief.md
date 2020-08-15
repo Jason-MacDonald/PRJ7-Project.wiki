@@ -154,134 +154,153 @@ The purpose of the application is to provide an online platform for users to cre
 ##### 4.2. Short Term Goals
 * Provide an online content platform for basic pen and paper style adventures for children, beginners or those interested in a more casual tabletop gaming experience.
 * Provide an introduction to table-top gaming.
+
 ##### 4.3. Long Term Goals
 * Provide an online content platform for pen and paper style adventures with a range of adventurer levels and difficulties.
 * Provide an online community environment. 
+
 ##### 4.4. Site Goals Summary
 The scope of the application for the PRJ course is limited to the short-term goals with a deliverable providing proof of concept for the use of Blazor in web development.
 
-5.	User Experience
-5.1.	Audience Definition
+#### 5. User Experience
+##### 5.1. Audience Definition
 Although users will be able to function as both content creators and adventurers, each role can be targeted differently in terms of design and usability. 
-5.1.1.	Content Creators
+
+###### 5.1.1. Content Creators
 Content Creators will be able to navigate through the project section of the application, creating, editing and releasing adventures to the store. Content creators are expected to be at the higher end of the age group between 12 and 18 years old.
-5.1.2.	Adventurers
+
+###### 5.1.2. Adventurers
 Adventurers will come from a range of demographics. The adventures will initially target younger children between 8 to 15 years old. It is expected that many adventurers will be introduced to the platform through parents or siblings.
  
-5.2.	Scenarios
+##### 5.2. Scenarios
+
+###### John Smith (Play)
 John Smith is and avid player among the Dungeons and Dragons Role Playing community. His children Jane and Joe often watch John playing through adventures with his friends and want to play but at ages 6 and 8, the mechanics of the game are too complicated. 
+
 John heard about the platform through a friend and wants to try it out with the kids. He grabs his mobile phone and searches for an adventure. The adventure he chooses requires a few resources:
-•	Some printed character and resource sheets,
-•	Coloring in equipment,
-•	Scissors,
-•	Glue.
+* Some printed character and resource sheets,
+* Coloring in equipment,
+* Scissors, and
+* Glue.
+
 John collects the items required and gathers the young adventurers. As they sit down to play, John starts the adventure on the application, reading out the narrative. John then clicks the button to the next event, which explains how to set up for the adventure (Naming characters, sorting stats etc).
 The team then set off into the unknown.
+
 Because this is the first time using the application, John has to look up the help system to make sure he is completing stat checks and decision events correctly.
+
 Around an hour later, the kids are getting a little restless and John decides they will have a break for a while and head out for a bike ride, and they can pick up later where they left off.
-Notes:
-•	The adventures displayed in the store and user libraries should provide a description of the adventure with a list and links to the required resources. This could be displayed directly on the card or within a new ‘page’.
-•	A help section should be provided for each event to provide contextual help. This could be hidden until a button is clicked.
-•	Adventure progress should be recorded so users can leave and come back to the same point of their adventure.
+
+##### Notes:
+* The adventures displayed in the store and user libraries should provide a description of the adventure with a list and links to the required resources. This could be displayed directly on the card or within a new ‘page’.
+* A help section should be provided for each event to provide contextual help. This could be hidden until a button is clicked.
+* Adventure progress should be recorded so users can leave and come back to the same point of their adventure.
+
 This functionality will require the user to be logged in. As John started an adventure directly from the store page, a notification requesting John to login should be provided, and the adventure added to his library. If John does not have an account or doesn’t want to login, the application should prompt John to create an account to save progress or skip to continue without the ability to save progress. 	
 
-
-
-
-
-
-
-
+###### Jane Doe (Creator)
 16-year-old Jane Doe has decided to create an adventure to share with her friends. She has played around with the application before so has an account and is familiar with the layout. She starts a new project and enters the details.
+
 Jane then creates the first chapter, entering the title, description and uploading an image. But Jane isn’t happy with the image and changes it before deciding that she doesn’t want an image on the first chapter and removes it.
+
 With the narrative finished for the first chapter, Jane creates a new link which will take the user to chapter two. Unfortunately, Jane hasn’t created chapter two, so she is unable to select it from the list of chapters to connect the link to.
+
 Jane is able to create and connect the link to a new chapter directly from the links page.
-Notes:
-•	The image functionality should include uploading, changing and deleting images.
-•	A list of chapters should be included in the links section where the user can select a chapter as the target for a link.
-•	If the user hasn’t created the chapter that a link will be connected to, they should be provided the option to create and link to a new chapter directly from the links page. This stops the user from having to navigate out to the main project to create a new chapter and navigating back to the chapter links to connect later.
+
+##### Notes:
+* The image functionality should include uploading, changing and deleting images.
+* A list of chapters should be included in the links section where the user can select a chapter as the target for a link.
+* If the user hasn’t created the chapter that a link will be connected to, they should be provided the option to create and link to a new chapter directly from the links page. This stops the user from having to navigate out to the main project to create a new chapter and navigating back to the chapter links to connect later.
  
-5.3.	Competitive Analysis
+##### 5.3. Competitive Analysis
 Competition for the RPG or Interactive Story space comes from a range of angles. This analysis will focus on the digital angle which includes both websites and applications.
-5.3.1.	Chooseyourstory.com
+
+###### 5.3.1. Chooseyourstory.com
 Chooseyourstory.com is an online interactive fiction website which allows users to create and play single player adventures online.
+
 The site design is a little dated, lacks responsiveness and does not respond to changes in screen size. The project requires:
-•	A desktop experience for content creation, and
-•	A desktop or mobile experience for adventuring.
+* A desktop experience for content creation, and
+* A desktop or mobile experience for adventuring.
+
 The site provides a wide range of help and resources through a list of links. This is bulky and may take time to find required information. Contextual help could filter information for the user and reduce the initial learning curve. Contextual help could be applied for both content creation and adventuring.
+
 The website includes a community forum for users to share ideas and request or provide help. The community aspect is outside the scope of the current project but should be evaluated for future work.
 
          
-Sourced from: https://chooseyourstory.com/Forums/Search.aspx
+*Sourced from: https://chooseyourstory.com/Forums/Search.aspx*
  
-5.3.2.	Squiffy and Quest
+###### 5.3.2. Squiffy and Quest
 Squiffy and Quest are applications designed to allow users to create and play choose-your-own style adventures. Squiffy is a very lightweight editor and Quest is a more comprehensive application which allows navigation, interaction and inventory systems.
+
 Squiffy is essentially a custom markdown editor which has a small learning curve but is also very limited. This can be a good option for a small interactive story but would become difficult to manage at a larger scale.
 
- 
 Quest has a far greater learning curve but provides the ability to create comprehensive text adventure games as well as interactive stories.
  
-5.3.3.	Twine
+###### 5.3.3. Twine
 Twine is an interactive story generator with a visual drag and drop system and Markdown editor. Twine is very simple to use, and its visual system makes it ideal to create and manage non-linear stories with many branches.
-A visual representation is outside the scope of the current project but should be evaluated for future work.
 
-       
+A visual representation is outside the scope of the current project but should be evaluated for future work.    
 
-5.4.	Competitive Analysis Summary
+##### 5.4. Competitive Analysis Summary
 There are many websites and applications that provide functionality which would benefit the project, such as:
-•	Community Environments,
-•	Visual Structure Management Tools,
-•	Custom Markdown Editors, and
-•	Range of help and tutorials.
-Most aspects are outside the scope of this project but should be considered for future work. 
-The competitive analysis revealed there is a range of learning curves for each system. The project will focus on minimising this curve by providing contextual help when and where it might be required. Examples include pop up and hover information and expandable help details for both creating and playing through adventures.
- 
-6.	Site Content
-6.1.	Content Grouping and Labelling
-The initial application will contain three main content groups, adventures, projects and accounts.
-6.1.1.	Adventures
-•	Adventures: A gallery of complete adventures that have been released.
-•	My Library: A gallery of adventures a user has added to their library.
-6.1.2.	Projects
-•	My Projects: A gallery of released and unreleased adventures created by the user.
-6.1.3.	Account
-•	Account Information: Basic account information for the user.
+* Community Environments,
+* Visual Structure Management Tools,
+* Custom Markdown Editors, and
+* Range of help and tutorials.
 
-7.	Functional Requirements
-7.1.	Frontend
-•	Reactive frontend interface,
-•	Form validation,
-•	Markdown compilation,
-•	Image browsing and uploading, and
-•	Pagination.
-7.2.	Backend
-•	Communication with client, and 
-•	Communication with database.
-7.3.	Database
-•	Account details,
-•	User library details,
-•	Store details, and
-•	Adventure details.
-o	Events
-o	Links
-o	Images
-7.4.	Other
-•	Image storage.
-7.5.	Functional Requirement Summary
+Most aspects are outside the scope of this project but should be considered for future work. 
+
+The competitive analysis revealed there is a range of learning curves for each system. The project will focus on minimizing this curve by providing contextual help when and where it might be required. Examples include pop up and hover information and expandable help details for both creating and playing through adventures.
+ 
+#### 6. Site Content
+#####6.1. Content Grouping and Labeling
+The initial application will contain three main content groups, adventures, projects and accounts.
+
+###### 6.1.1. Adventures
+* Adventures: A gallery of complete adventures that have been released.
+* My Library: A gallery of adventures a user has added to their library.
+
+###### 6.1.2. Projects
+* My Projects: A gallery of released and unreleased adventures created by the user.
+
+###### 6.1.3. Account
+* Account Information: Basic account information for the user.
+
+#### 7. Functional Requirements
+##### 7.1. Frontend
+* Reactive frontend interface,
+* Form validation,
+* Markdown compilation,
+* Image browsing and uploading, and
+* Pagination.
+
+##### 7.2. Backend
+* Communication with client, and 
+* Communication with database.
+
+##### 7.3. Database
+* Account details,
+* User library details,
+* Store details, and
+* Adventure details.
+- Events
+- Links
+- Images
+
+##### 7.4. Other
+* Image storage.
+
+##### 7.5. Functional Requirement Summary
 The functional requirements revealed are relatively standard for a web application. The design phase of the SDLC would normally define each system in more detail. As Blazor is an unknown technology, the design of these systems will be revealed during the implementation (research) phase. 
 
-
-
-
-8.	Site Structure
-8.1.	Site Structure Listing
-•	Home
-o	Adventures
-	Adventure (Play)
-o	My Library
-	Adventure (Play)
-o	My Projects
-	Create / Edit Project
+#### 8. Site Structure
+##### 8.1. Site Structure Listing
+- Home
+- - Adventures
+- - - Adventure (Play)
+- - My Library
+- - -Adventure (Play)
+- - My Projects
+	Create / Edit Project
 •	Create / Edit Chapter
 o	Create / Edit Link
 o	Login / Register
