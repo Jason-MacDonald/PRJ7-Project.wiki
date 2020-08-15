@@ -1,10 +1,6 @@
-### PRJ7: Web Application Design Brief
-### Jason A. W. MacDonald
-### Nelson Marlborough Institute of Technology
-
 |Contents||
 |---|---|
-|1.|[Executive Summary](#1.-Executive-Summary)|
+|1.|[Executive Summary](###1.-Executive-Summary)|
 |2.|[Introduction](#2.-Introduction)|
 |3.|[User Requirements](#3.-User-Requirements)|
 |4.|[Site Goals](#4.-Site-Goals)|
