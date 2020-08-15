@@ -11,7 +11,7 @@
 |9.|[Visual Design](#9.-Visual-Design)|
 |10.|[Updates](#10.-Updates)|
  
-### 1. Executive Summary
+### Executive Summary
 
 This report is the documentation for the Analysis and Design phase for a proposed web-application. 
 The purpose of this report is to reveal and establish requirements, goals and content for the project and moves into the initial design of the user interface. 
