@@ -267,7 +267,7 @@ The following diagram also includes the components that will be required for eac
 *The grey background indicates the component uses a form.*
  
 #### Visual Design
-> see project document
+> see project document [here](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Design%20Brief.docx).
  
 #### Updates
 Back buttons
