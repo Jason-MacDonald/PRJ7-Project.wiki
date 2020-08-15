@@ -176,9 +176,6 @@ The site design is a little dated, lacks responsiveness and does not respond to 
 The site provides a wide range of help and resources through a list of links. This is bulky and may take time to find required information. Contextual help could filter information for the user and reduce the initial learning curve. Contextual help could be applied for both content creation and adventuring.
 
 The website includes a community forum for users to share ideas and request or provide help. The community aspect is outside the scope of the current project but should be evaluated for future work.
-
-         
-*Sourced from: https://chooseyourstory.com/Forums/Search.aspx*
  
 ###### Squiffy and Quest
 Squiffy and Quest are applications designed to allow users to create and play choose-your-own style adventures. Squiffy is a very lightweight editor and Quest is a more comprehensive application which allows navigation, interaction and inventory systems.
