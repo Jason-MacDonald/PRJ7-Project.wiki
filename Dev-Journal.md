@@ -168,6 +168,42 @@ UNDER CONSTRUCTION
 *16th Aug, 2020*
 
 ### Progress
+Week Four was set aside for the Design Phase of the Software Development Life-Cycle.
+
+#### Design Phase
+The Design phase of the SDLC is focused on transitioning the project from *what* is required to *how* it will be accomplished. This phase is normally where hardware and software selections are made, and the physical design documents are created.
+
+Due to the projects research component, the specific framework has already been selected. The project is using Blazor web assembly and ASP.NET. I have enough experience with blazor to piece together a mock up of the user interface within Blazor. However many systems can't be designed until research has been completed. For example, the database will be created using a migration technique which creates the database based on project data classes. This is a relatively unknown technique so any decisions or diagrams created at the moment would be a pure guess.
+
+It has become clear that the Waterfall SDLC is better suited for known technologies, where a comprehensive physical design can be created during the design phase. However it still has it's place in the realm of research development, with it's main benefit being its structured path with easily measurable milestones, and defined scope for the project.
+
+It may be a benefit to attempt creating a range of documents at the end of the project with the knowledge gained from the development / research phase.
+
+#### Diagrams
+I attempted to create additional diagrams including a Use Case diagram and Structured English. However, they were difficult to piece together with my limited understanding of Blazor's requirements.    
+
+|Task|Time|
+|---|---|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan Progress and Changes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
+
+[back to top](#)
+
+UNDER CONSTRUCTION
+# Week Five
+*23rd Aug, 2020*
+
+### Progress
 
 |Task|Time|
 |---|---|
