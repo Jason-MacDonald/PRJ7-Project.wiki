@@ -201,8 +201,14 @@ This will require a modified approach for the design phase which will merge with
 ### Plan Progress and Changes
 The boundary between the design and implementation phase has been opened. This is a departure from the Waterfall SDLC, however other concepts and philosophies can be maintained. 
 
+The mock ups need further work.
+
 ### Plan for the Following Week
-* Begin development on the user interface of the application.
+* Finish Mock Ups.
+Begin development on the user interface of the application.
+* Create pages for required components.
+* Introduce basic navigation using page directives and Blazor's Navigation Manager.
+* Create a generic list component to be used for adventures, projects, chapters and links. 
 
 [back to top](#)
 
@@ -220,6 +226,7 @@ UNDER CONSTRUCTION
 ### Supervisor Meeting
 
 ### Plan Progress and Changes
+Development of the create and edit pages [project, chapter, link] has indicated a separate page will be required for each function (create and edit), although the form and logic for both can be developed inside a single form component.
 
 ### Plan for the Following Week
 
