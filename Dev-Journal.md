@@ -192,17 +192,17 @@ The research component of the project requires many of the design decisions to b
 |---|---|
 
 ### Issues and Fixes
-It may be a benefit to attempt creating a range of documents at the end of the project with the knowledge gained from the development / research phase.
+The design phase of the Waterfall SDLC remains incomplete due to further research needed before decisions can be made. 
+
+This will require a modified approach for the design phase which will merge with the implementation phase. It may be a benefit to attempt creating a range of documents at the end of the project with the knowledge gained from the development / research phase.
 
 ### Supervisor Meeting
 
 ### Plan Progress and Changes
+The boundary between the design and implementation phase has been opened. This is a departure from the Waterfall SDLC, however other concepts and philosophies can be maintained. 
 
 ### Plan for the Following Week
-
-### Notes
-
-### Resources
+* Begin development on the user interface of the application.
 
 [back to top](#)
 
