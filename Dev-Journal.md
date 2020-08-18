@@ -181,10 +181,10 @@ It has become clear that the Waterfall SDLC is better suited for known technolog
 The difficulty arises from switching the Logical design into a Physical design. The design brief template used to document the analysis and design phase of the project comes from previous learning in JavaScript web development. I have added additional information along side the Wire-frames to indicate data validation criteria and some logic in structured English.
 
 ##### Input Validation
-The input validation information is based on previous experience working with databases. Although the actual implementation may be different, the validation rules help determine the functionality.
+The input validation information is based on previous experience working with databases. Although the actual implementation may be different, the validation rules help determine some of the input rules that will be needed.
 
 ##### Structured English
-As above, the structured English explains the logic in simple terms but does not actually illustrate how it will be implemented. Using structured English in standard architectures can closely mirror the final code. However in a component based architecture, this logic will be very different.
+The structured English explains the logic in simple terms but does not actually illustrate how it will be implemented. Using structured English in standard architectures can closely mirror the final code. However in a component based architecture, this logic will be very different.
 
 The research component of the project requires many of the design decisions to be made during the Implementation (and research?) phase. As a result, the project has to ignore or modify the Waterfall SDLC's philosophy of completing one phase before moving on to the next.    
 
@@ -197,6 +197,11 @@ The design phase of the Waterfall SDLC remains incomplete due to further researc
 This will require a modified approach for the design phase which will merge with the implementation phase. It may be a benefit to attempt creating a range of documents at the end of the project with the knowledge gained from the development / research phase.
 
 ### Supervisor Meeting
+This week included the first supervisor meeting for the project with Matthias. The meeting was held online through the Microsoft Teams platform. We discussed the current progress off the project including the resources being used such as Github for documentation and source control and offcourse, the project itself.  
+Some of the important outcomes of the meeting included:
+* Ensuring elements of the application are defined appropriately, for example; defining Balzor Web Assembly and comparing it with Blazor Server Side.
+* Analyzing and Comparing the Entity Framework style database development to be used in the project with the more manual database development.
+* Determine how to properly document the Design Phase of the chosen SDLC (discussed above).
 
 ### Plan Progress and Changes
 The boundary between the design and implementation phase has been opened. This is a departure from the Waterfall SDLC, however other concepts and philosophies can be maintained. 
@@ -208,7 +213,7 @@ The mock ups need further work.
 Begin development on the user interface of the application.
 * Create pages for required components.
 * Introduce basic navigation using page directives and Blazor's Navigation Manager.
-* Create a generic list component to be used for adventures, projects, chapters and links. 
+* Introduce component forms.
 
 [back to top](#)
 
