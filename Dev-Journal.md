@@ -221,7 +221,6 @@ Begin development on the user interface of the application.
 * Create pages for required components.
 * Introduce basic navigation using page directives and Blazor's Navigation Manager.
 * Introduce component forms.
-
 [back to top](#)
 
 UNDER CONSTRUCTION
