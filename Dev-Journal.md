@@ -190,6 +190,13 @@ The research component of the project requires many of the design decisions to b
 
 |Task|Time|
 |---|---|
+|Design Brief|4 hours|
+|Supervisor Meeting|1 hour|
+|Additional Design Documentation|2 hours|
+|Resource Update|2 hours|
+|Updating Task Boards|1 hour|
+|Journal Entry|1.5 hour|
+|Total Hours|11.5 hours|
 
 ### Issues and Fixes
 The design phase of the Waterfall SDLC remains incomplete due to further research needed before decisions can be made. 
@@ -225,6 +232,16 @@ UNDER CONSTRUCTION
 
 |Task|Time|
 |---|---|
+|Creating Components|1 hour|
+|Researching and Applying Navigation|3 hours|
+|Researching and Creating Generic List Component|2.5 hours|
+|Researching and Creating Reusable Forms|6 hours|
+|Researching and Creating File Upload Component|2.5 hours|
+|Supervisor Meeting||
+|Updating Task Boards|1 hour|
+|Journal Entry||
+|Total Hours||
+
 
 ### Issues and Fixes
 
