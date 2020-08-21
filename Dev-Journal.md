@@ -199,7 +199,7 @@ The research component of the project requires many of the design decisions to b
 |Total Hours|11.5 hours|
 
 ### Issues and Fixes
-The design phase of the Waterfall SDLC remains incomplete due to further research needed before decisions can be made. 
+The design phase of the Waterfall SDLC remains *incomplete* due to further research needed before decisions can be made. 
 
 This will require a modified approach for the design phase which will merge with the implementation phase. It may be a benefit to attempt creating a range of documents at the end of the project with the knowledge gained from the development / research phase.
 
@@ -229,31 +229,58 @@ UNDER CONSTRUCTION
 *23rd Aug, 2020*
 
 ### Progress
+The original plan for Week Five was to start working on the applications user interface. 
+
+#### Application
+Creating components is a simple and straight forward process. Navigation was implemented using Blazors navigation system which uses page directives and a Navigation Manager. 
+
+Styling is generated using standard css and Blazor has default inclusion of several libraries such as bootstrap and iconify.
+
+#### Database
+It quickly became cumbersome having to create temporary data to test functionality. With many user interface components ready to be further developed, it made sense to work on the back end and database earlier than scheduled. I setup the data classes for database migration which required additional navigational properties. When relating it to the projects ERD, these properties define the relationships between entities.
+
+#### Back-end
+I had to follow a tutorial to create the back-end Http Service. This is very similar to the self host we created in SDV6 however I am finding that I still struggle with fundamental concepts such as async programming and generics. I hope to gain more experience with these topics during the project, working towards a better understanding.
+
+#### Seminar
+The first *seminar* for the semester required us to present our project to other students working on a Project. It was interesting to hear what everyone was working on and during my presentation I was asked how I was going with the Waterfall SDLC used for the project. 
+
+I discussed how it needed to be modified slightly because of the research required before the design documentation could be completed. Callum mentioned that he had the same struggle with diagramming for a component based front-end during SDV in the previous semester, we discussed how the problem may not only be due to experience with the technology but lack of diagramming techniques available for component based architecture.  
 
 |Task|Time|
 |---|---|
+|Create ERD|30 min|
 |Creating Components|1 hour|
 |Researching and Applying Navigation|3 hours|
 |Researching and Creating Generic List Component|2.5 hours|
 |Researching and Creating Reusable Forms|6 hours|
 |Researching and Creating File Upload Component|2.5 hours|
-|Supervisor Meeting||
-|Updating Task Boards|1 hour|
-|Journal Entry||
-|Total Hours||
-
+|Researching and Creating Database|2 hours|
+|Seminar|2 hours|
+|Supervisor Meeting|1 hour|
+|Updating Task Boards|30 min|
+|Journal Entry|1.5 hours|
+|Total Hours|20 hours|
 
 ### Issues and Fixes
+One issue about the database revealed during the week is the requirement for save data to be saved within the library-adventure entity. While considering this, I also realized that the last played date time would also be useful for filtering. The following fields ned to be added to the data models and propagated to the database.
+DateTime LastUsed
+int CurrentChapter 
 
 ### Supervisor Meeting
 
 ### Plan Progress and Changes
-Development of the create and edit pages [project, chapter, link] has indicated a separate page will be required for each function (create and edit), although the form and logic for both can be developed inside a single form component.
+* Development of the create and edit pages [project, chapter, link] has indicated a separate page will be required for each function (create and edit), although the form and logic for both can be developed inside a single form component.
+* Research and Development of the back end has been moved forward.
 
 ### Plan for the Following Week
-
-### Notes
+* Continue development of back-end and database. (CRUD functionality)
+* Communicate across the application.
+* Display / use information from the database on the user interface.
 
 ### Resources
+
+* Udemy Blazor Course:
+[https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 
 [back to top](#)
