@@ -15,8 +15,8 @@ This is a .md version of the Design Brief available for download [here](https://
  
 ### Executive Summary
 
-This report is the documentation for the Analysis and Design phase for a proposed web-application. 
-The purpose of this report is to reveal and establish requirements, goals and content for the project and moves into the initial design of the user interface. 
+This report is the documentation for the **Analysis** and **Design** phase for a proposed web-application. 
+The purpose of this report is to reveal and establish **requirements**, **goals** and **content** for the project and moves into the initial **design** of the **user interface**. 
 
 Blazor is the chosen technology for the front-end user interface. The ASP.NET Blazor feature uses a component-based architecture which allows creation of high-level components that can replicate the same functionality in multiple places.
 
@@ -40,11 +40,11 @@ The proposed application will make use of a small sub-set of table-top gaming ru
 Players will be able to print off required resources to supplement the game such as character sheets with an area for recording basic stats (health, attack, defense and brains). The users will also be able to print off equipment and item pages which can be cut out, coloured and attached to the user’s character sheet.
 
 Content creators will be able to generate adventures by forming and connecting a range of events, including:
-* Story Event: An event which progresses the narrative of the story.
-* Decision Event: An event where players will make decisions, the outcome will be determined by the event details designed by the content creator.
-* Stat Check Event: Players are required to roll dice and make small calculations to see if they succeed or fail at a provided task and are presented with an outcome.
-* Battle Event: Enemies will have a range of stats, and an attribute. Players are able to fight an enemy by rolling dice, adding their personal value to the attribute of the opponent and see if their value is higher than the enemy’s.
-* Additional Event: Future development.
+* **Story Event**: An event which progresses the narrative of the story.
+* **Decision Event**: An event where players will make decisions, the outcome will be determined by the event details designed by the content creator.
+* **Stat Check Event**: Players are required to roll dice and make small calculations to see if they succeed or fail at a provided task and are presented with an outcome.
+* **Battle Event**: Enemies will have a range of stats, and an attribute. Players are able to fight an enemy by rolling dice, adding their personal value to the attribute of the opponent and see if their value is higher than the enemy’s.
+* **Additional Event**: Future development.
 
 Players will be able to interact with an adventure via computer or mobile device. The players will see a description of the event and choices they can make or actions they can perform. Once players resolve the requirements of the event, they can select an outcome, respond to the outcome, and move on to the next event.
  
@@ -127,7 +127,7 @@ Adventurers will come from a range of demographics. The adventures will initiall
 ##### Scenarios
 
 ###### John Smith (Play)
-John Smith is and avid player among the Dungeons and Dragons Role Playing community. His children Jane and Joe often watch John playing through adventures with his friends and want to play but at ages 6 and 8, the mechanics of the game are too complicated. 
+*John Smith is and avid player among the Dungeons and Dragons Role Playing community. His children Jane and Joe often watch John playing through adventures with his friends and want to play but at ages 6 and 8, the mechanics of the game are too complicated. 
 
 John heard about the platform through a friend and wants to try it out with the kids. He grabs his mobile phone and searches for an adventure. The adventure he chooses requires a few resources:
 * Some printed character and resource sheets,
@@ -140,7 +140,7 @@ The team then set off into the unknown.
 
 Because this is the first time using the application, John has to look up the help system to make sure he is completing stat checks and decision events correctly.
 
-Around an hour later, the kids are getting a little restless and John decides they will have a break for a while and head out for a bike ride, and they can pick up later where they left off.
+Around an hour later, the kids are getting a little restless and John decides they will have a break for a while and head out for a bike ride, and they can pick up later where they left off.*
 
 ##### Notes:
 * The adventures displayed in the store and user libraries should provide a description of the adventure with a list and links to the required resources. This could be displayed directly on the card or within a new ‘page’.
@@ -150,13 +150,13 @@ Around an hour later, the kids are getting a little restless and John decides th
 This functionality will require the user to be logged in. As John started an adventure directly from the store page, a notification requesting John to login should be provided, and the adventure added to his library. If John does not have an account or doesn’t want to login, the application should prompt John to create an account to save progress or skip to continue without the ability to save progress. 	
 
 ###### Jane Doe (Creator)
-16-year-old Jane Doe has decided to create an adventure to share with her friends. She has played around with the application before so has an account and is familiar with the layout. She starts a new project and enters the details.
+*16-year-old Jane Doe has decided to create an adventure to share with her friends. She has played around with the application before so has an account and is familiar with the layout. She starts a new project and enters the details.
 
 Jane then creates the first chapter, entering the title, description and uploading an image. But Jane isn’t happy with the image and changes it before deciding that she doesn’t want an image on the first chapter and removes it.
 
 With the narrative finished for the first chapter, Jane creates a new link which will take the user to chapter two. Unfortunately, Jane hasn’t created chapter two, so she is unable to select it from the list of chapters to connect the link to.
 
-Jane is able to create and connect the link to a new chapter directly from the links page.
+Jane is able to create and connect the link to a new chapter directly from the links page.*
 
 ##### Notes:
 * The image functionality should include uploading, changing and deleting images.
@@ -164,7 +164,7 @@ Jane is able to create and connect the link to a new chapter directly from the l
 * If the user hasn’t created the chapter that a link will be connected to, they should be provided the option to create and link to a new chapter directly from the links page. This stops the user from having to navigate out to the main project to create a new chapter and navigating back to the chapter links to connect later.
  
 ##### Competitive Analysis
-Competition for the RPG or Interactive Story space comes from a range of angles. This analysis will focus on the digital angle which includes both websites and applications.
+Competition for the RPG or Interactive Story space comes from a range of angles such as books, physical game systems and digital interactive fiction. This analysis will focus on the digital angle which includes both websites and applications.
 
 ###### Chooseyourstory.com
 Chooseyourstory.com is an online interactive fiction website which allows users to create and play single player adventures online.
@@ -176,6 +176,8 @@ The site design is a little dated, lacks responsiveness and does not respond to 
 The site provides a wide range of help and resources through a list of links. This is bulky and may take time to find required information. Contextual help could filter information for the user and reduce the initial learning curve. Contextual help could be applied for both content creation and adventuring.
 
 The website includes a community forum for users to share ideas and request or provide help. The community aspect is outside the scope of the current project but should be evaluated for future work.
+
+
  
 ###### Squiffy and Quest
 Squiffy and Quest are applications designed to allow users to create and play choose-your-own style adventures. Squiffy is a very lightweight editor and Quest is a more comprehensive application which allows navigation, interaction and inventory systems.
