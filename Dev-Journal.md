@@ -3,6 +3,7 @@ WEEK:
 [2](#Week-Two)
 [3](#Week-Three)
 [4](#Week-Four)
+[5](#Week-Five)
 
 # Week One 
 *26th Jul, 2020*
@@ -263,11 +264,12 @@ I discussed how it needed to be modified slightly because of the research requir
 |Total Hours|20 hours|
 
 ### Issues and Fixes
-One issue about the database revealed during the week is the requirement for save data to be saved within the library-adventure entity. While considering this, I also realized that the last played date time would also be useful for filtering. The following fields ned to be added to the data models and propagated to the database.
-DateTime LastUsed
-int CurrentChapter 
+One issue about the database revealed during the week is the requirement for save data to be saved within the library-adventure entity. While considering this, I also realized that the last played date time would also be useful for filtering. The following fields need to be added to the data models and propagated to the database.
+* DateTime LastUsed
+* int CurrentChapter 
 
 ### Supervisor Meeting
+For this weeks meeting we discussed the difficulties I'm having with the design documentation. We also discussed some considerations for future work of the project such as versioning and community aspects. Although these are outside the scope of the current project, it does provide more information for design decisions.
 
 ### Plan Progress and Changes
 * Development of the create and edit pages [project, chapter, link] has indicated a separate page will be required for each function (create and edit), although the form and logic for both can be developed inside a single form component.
