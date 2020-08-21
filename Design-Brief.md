@@ -1,5 +1,3 @@
-This is a .md version of the Design Brief available for download [here](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Design%20Brief.docx) in .docx 
-
 |Contents||
 |---|---|
 |1.|[Executive Summary](#Executive-Summary)|
@@ -177,7 +175,9 @@ The site provides a wide range of help and resources through a list of links. Th
 
 The website includes a community forum for users to share ideas and request or provide help. The community aspect is outside the scope of the current project but should be evaluated for future work.
 
+![cyos-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/cyos-01.png)
 
+![cyos-02](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/cyos-02.png)
  
 ###### Squiffy and Quest
 Squiffy and Quest are applications designed to allow users to create and play choose-your-own style adventures. Squiffy is a very lightweight editor and Quest is a more comprehensive application which allows navigation, interaction and inventory systems.
@@ -185,9 +185,15 @@ Squiffy and Quest are applications designed to allow users to create and play ch
 Squiffy is essentially a custom markdown editor which has a small learning curve but is also very limited. This can be a good option for a small interactive story but would become difficult to manage at a larger scale.
 
 Quest has a far greater learning curve but provides the ability to create comprehensive text adventure games as well as interactive stories.
+
+![squ-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/squ-01.png)
  
 ###### Twine
 Twine is an interactive story generator with a visual drag and drop system and Markdown editor. Twine is very simple to use, and its visual system makes it ideal to create and manage non-linear stories with many branches.
+
+![twi-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/twi-01.png)
+
+![twi-02](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/twi-02.png)
 
 A visual representation is outside the scope of the current project but should be evaluated for future work.    
 
@@ -260,20 +266,73 @@ The functional requirements revealed are relatively standard for a web applicati
 ##### Architectural Blueprints
 The diagram below illustrates a high-level view of the applications architecture. The application uses a very flat architecture with exception of the Project section. Content creation is separated into cascading sections which allows creators to focus on one aspect at a time and enables implementation of contextual help at each level.
 
+![blueprint-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/blueprint-01.png)
+
 The following diagram also includes the components that will be required for each ‘page’. This reveals several components which could be reused throughout the application, including:
 * Filters,
 * Galleries,
 * Pagination, and
 * Generic Lists.
+
+![blueprint-02](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/blueprint-02.png)
  
 *The grey background indicates the component uses a form.*
  
 #### Visual Design
-> see project document [here](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Design%20Brief.docx).
+
+#### Wireframes
+
+##### Main Layout
+
+![sb-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-01.png)
+
+##### Adventures
+
+![sb-02](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-02.png)
+
+##### My Library
+
+![sb-03](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-03.png)
+
+##### My Projects
+
+![sb-04](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-04.png)
+
+##### Project
+
+![sb-05](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-05.png)
+
+##### Chapter
+
+![sb-06](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-06.png)
+
+##### Links
+
+![sb-07](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-07.png)
+
+##### Adventure
+
+![sb-08](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-08.png)
+
+##### Login / Register
+
+![sb-09](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-09.png)
+
+##### Account
+
+![sb-11](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-11.png)
  
 #### Updates
-Back buttons
+#####Back buttons
 Navigation buttons to go back need to be implemented in several areas. This will require a cancel option and a save and close option.
+
+##### ERD Entity Relationship Diagram
+![erd-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/erd-01.png)
+
+##### Component Diagram
+![uc-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/uc-01.png)
+
+
 	
 
 
