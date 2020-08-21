@@ -322,14 +322,14 @@ The following diagram also includes the components that will be required for eac
 
 ![sb-10](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-10.png)
  
-#### Updates
-#####Back buttons
+### Updates
+#### Back buttons
 Navigation buttons to go back need to be implemented in several areas. This will require a cancel option and a save and close option.
 
-##### ERD Entity Relationship Diagram
-![erd-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/erd-01.png)
+#### ERD Entity Relationship Diagram
+![erd](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/erd.png)
 
-##### Component Diagram
+#### Component Diagram
 ![uc-01](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/uc-01.png)
 
 
