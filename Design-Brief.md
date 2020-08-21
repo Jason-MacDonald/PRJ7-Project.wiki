@@ -320,7 +320,7 @@ The following diagram also includes the components that will be required for eac
 
 ##### Account
 
-![sb-11](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-11.png)
+![sb-10](https://github.com/Jason-MacDonald/PRJ7-Project/blob/master/Images/sb-10.png)
  
 #### Updates
 #####Back buttons
