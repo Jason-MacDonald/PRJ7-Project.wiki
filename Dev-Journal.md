@@ -286,3 +286,9 @@ For this weeks meeting we discussed the difficulties I'm having with the design 
 [https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 
 [back to top](#)
+
+UNDER CONSTRUCTION
+
+### Resources
+
+* https://docs.microsoft.com/en-us/aspnet/core/security/authorization/resourcebased?view=aspnetcore-3.1
