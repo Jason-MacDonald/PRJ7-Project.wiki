@@ -4,6 +4,7 @@ WEEK:
 [3](#Week-Three)
 [4](#Week-Four)
 [5](#Week-Five)
+[6](#Week-Six)
 
 # Week One 
 *26th Jul, 2020*
@@ -291,41 +292,46 @@ For this weeks meeting we discussed the difficulties I'm having with the design 
 *23rd Aug, 2020*
 
 ### Progress
-The Original plan for this week was to continue developing the Blazor user interface. As creating test data was becoming rather cumbersome, I shifted to developing the back-end on the last day of last week.
+The Original plan for this week was to continue developing the Blazor user interface. As creating test data was becoming rather cumbersome, I shifted to developing the back-end on the last day of last week. Most of this weeks progress is based on development of the communication between the applications server and database.
 
 #### Application
+Starting with the front end before moving to the back-end has provided a few advantages. The first one is the simplicity of testing that what I am working is actually working by quickly throwing it to the front end. 
 
+This has also helped me to get around the lack of debugging for the server side and breakpoints to step through the code doesn't work. I also receive error messages that mean very little to me so finding where the problem actually is can be quite difficult.
 
 #### Back-end
+While the front end development has been speedy and I'm tempted to say easy, the back-end wasn't so much. This really comes down to experience with .NET Core which was very limited if non existent prior to this project. I followed through a tutorial to get the base of the server up and running and feel as though I've only come away with a basic understanding of how everything is working.
+
+I also found there were many changes required to my original database design to fit in with the provided authentication and authorization service. Luckily this is actually simple to fix in the servers object explorer.
+
+I'm also struggling to find documentation on back-end resource based authorization. I can give users certain roles to allow or deny access to certain components and even server routes but I haven't found a working solution for individual user access on the back-end. This is going to be important for security.   
 
 #### Database
+Using .NET Cores authentication service automatically generated a range of tables in the database that it required. I've worked out how to add and remove roles (such as admin or anonymous) to a user but need to increase my understanding of Claims, which are basically the keys that are given to each user or role to allow aspects to certain things. 
 
 |Task|Time|
 |---|---|
-|Create ERD|30 min|
-|Creating Components|1 hour|
-|Researching and Applying Navigation|3 hours|
-|Researching and Creating Generic List Component|2.5 hours|
-|Researching and Creating Reusable Forms|6 hours|
-|Researching and Creating File Upload Component|2.5 hours|
-|Researching and Creating Database|2 hours|
-|Seminar|2 hours|
+|||
+|Researching and Developing Authentication|6 hours|
+|Researching and Developing Authorization [See issues]|14 hours|
+|CRUD Development|8 hours|
+|||
 |Supervisor Meeting|1 hour|
+|Living Timeline|1 hour|
 |Updating Task Boards|30 min|
 |Journal Entry|1.5 hours|
-|Total Hours|20 hours|
+|Total Hours||
 
 ### Issues and Fixes
+* Unable to retrieve current user from the back-end (See resource-based authorization resource in resources). I have unsuccessfully attempted to add imperative authorization without success.Needs further research and testing. 
 
 ### Supervisor Meeting
+I've also created a living timeline record in excel which keeps a record of the original timeline, the actual timeline and the changes made.
 
 ### Plan Progress and Changes
 With a reasonable understanding of what the Blazor client required to communicate with the applications server, development shifted to the back-end. Initially I intended the project to focus on the client for three weeks but only took just under a week to get most of the components relatively functional. I'm not sure how much of this to put against my previous learning in JavaScript web development frameworks and how much is due to the simplicity of Blazor.
 
 ### Plan for the Following Week
-* Continue development of back-end and database. (CRUD functionality)
-* Communicate across the application.
-* Display / use information from the database on the user interface.
 
 ### Resources
 
