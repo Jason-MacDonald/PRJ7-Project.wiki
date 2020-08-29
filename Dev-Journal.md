@@ -307,31 +307,41 @@ I also found there were many changes required to my original database design to 
 I'm also struggling to find documentation on back-end resource based authorization. I can give users certain roles to allow or deny access to certain components and even server routes but I haven't found a working solution for individual user access on the back-end. This is going to be important for security.   
 
 #### Database
-Using .NET Cores authentication service automatically generated a range of tables in the database that it required. I've worked out how to add and remove roles (such as admin or anonymous) to a user but need to increase my understanding of Claims, which are basically the keys that are given to each user or role to allow aspects to certain things. 
+Using .NET Cores authentication service automatically generated a range of tables in the database that it required. I've worked out how to add and remove roles (such as admin or anonymous) to a user but need to increase my understanding of Claims, which are basically the keys that are given to each user or role to allow aspects to certain things.
+
+#### Image System
+The image system was another difficult aspect of the project. For project simplicity the images are saved to the application. The functionality is currently only applied to the main project edit page but will need to be added for each chapter and also for resources. 
 
 |Task|Time|
 |---|---|
-|||
 |Researching and Developing Authentication|6 hours|
 |Researching and Developing Authorization [See issues]|14 hours|
 |CRUD Development|8 hours|
-|||
+|Developing Filter Component and Functionality|4 hours|
+|Development of Image Saving System|8 hours|
 |Supervisor Meeting|1 hour|
 |Living Timeline|1 hour|
 |Updating Task Boards|30 min|
 |Journal Entry|1.5 hours|
-|Total Hours||
+|Total Hours|44 hours|
 
 ### Issues and Fixes
 * Unable to retrieve current user from the back-end (See resource-based authorization resource in resources). I have unsuccessfully attempted to add imperative authorization without success.Needs further research and testing. 
+* The authentication and authorization service provided by .NET core required its own set of tables for the database which left my original user entity unnecessary. Luckily adjusting the database is rather simple using entity framework and SQL explorer.
 
 ### Supervisor Meeting
+Due to tutors research week we initially planned to have a quick catch up but ended up taking the full hour. We mainly discussed where the project is at the moment which was developing the CRUD functionality. One thing I've noticed at the meetings is that Matthias is able to provide a number of things I hadn't considered, such as archiving things instead of or prior to deleting them. These additional considerations or ideas is something that is missing when working on a sole project.
+
 I've also created a living timeline record in excel which keeps a record of the original timeline, the actual timeline and the changes made.
 
 ### Plan Progress and Changes
 With a reasonable understanding of what the Blazor client required to communicate with the applications server, development shifted to the back-end. Initially I intended the project to focus on the client for three weeks but only took just under a week to get most of the components relatively functional. I'm not sure how much of this to put against my previous learning in JavaScript web development frameworks and how much is due to the simplicity of Blazor.
 
 ### Plan for the Following Week
+* Tidy up user interface.
+* Add image functionality to Chapters.
+* Tidy up code.
+* Continue researching and testing / developing resource based authorization.
 
 ### Resources
 
