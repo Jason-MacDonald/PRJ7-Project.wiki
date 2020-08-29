@@ -225,7 +225,6 @@ Begin development on the user interface of the application.
 
 [back to top](#)
 
-UNDER CONSTRUCTION
 # Week Five
 *23rd Aug, 2020*
 
@@ -237,11 +236,11 @@ Creating components is a simple and straight forward process. Navigation was imp
 
 Styling is generated using standard css and Blazor has default inclusion of several libraries such as bootstrap and iconify.
 
-#### Database
-It quickly became cumbersome having to create temporary data to test functionality. With many user interface components ready to be further developed, it made sense to work on the back end and database earlier than scheduled. I setup the data classes for database migration which required additional navigational properties. When relating it to the projects ERD, these properties define the relationships between entities.
-
 #### Back-end
 I had to follow a tutorial to create the back-end Http Service. This is very similar to the self host we created in SDV6 however I am finding that I still struggle with fundamental concepts such as async programming and generics. I hope to gain more experience with these topics during the project, working towards a better understanding.
+
+#### Database
+It quickly became cumbersome having to create temporary data to test functionality. With many user interface components ready to be further developed, it made sense to work on the back end and database earlier than scheduled. I setup the data classes for database migration which required additional navigational properties. When relating it to the projects ERD, these properties define the relationships between entities.
 
 #### Seminar
 The first *seminar* for the semester required us to present our project to other students working on a Project. It was interesting to hear what everyone was working on and during my presentation I was asked how I was going with the Waterfall SDLC used for the project. 
@@ -260,8 +259,9 @@ I discussed how it needed to be modified slightly because of the research requir
 |Seminar|2 hours|
 |Supervisor Meeting|1 hour|
 |Updating Task Boards|30 min|
+|Database Dev|8 hours|
 |Journal Entry|1.5 hours|
-|Total Hours|20 hours|
+|Total Hours|28 hours|
 
 ### Issues and Fixes
 One issue about the database revealed during the week is the requirement for save data to be saved within the library-adventure entity. While considering this, I also realized that the last played date time would also be useful for filtering. The following fields need to be added to the data models and propagated to the database.
@@ -287,8 +287,51 @@ For this weeks meeting we discussed the difficulties I'm having with the design 
 
 [back to top](#)
 
-UNDER CONSTRUCTION
+# Week Six
+*23rd Aug, 2020*
+
+### Progress
+The Original plan for this week was to continue developing the Blazor user interface. As creating test data was becoming rather cumbersome, I shifted to developing the back-end on the last day of last week.
+
+#### Application
+
+
+#### Back-end
+
+#### Database
+
+|Task|Time|
+|---|---|
+|Create ERD|30 min|
+|Creating Components|1 hour|
+|Researching and Applying Navigation|3 hours|
+|Researching and Creating Generic List Component|2.5 hours|
+|Researching and Creating Reusable Forms|6 hours|
+|Researching and Creating File Upload Component|2.5 hours|
+|Researching and Creating Database|2 hours|
+|Seminar|2 hours|
+|Supervisor Meeting|1 hour|
+|Updating Task Boards|30 min|
+|Journal Entry|1.5 hours|
+|Total Hours|20 hours|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan Progress and Changes
+With a reasonable understanding of what the Blazor client required to communicate with the applications server, development shifted to the back-end. Initially I intended the project to focus on the client for three weeks but only took just under a week to get most of the components relatively functional. I'm not sure how much of this to put against my previous learning in JavaScript web development frameworks and how much is due to the simplicity of Blazor.
+
+### Plan for the Following Week
+* Continue development of back-end and database. (CRUD functionality)
+* Communicate across the application.
+* Display / use information from the database on the user interface.
 
 ### Resources
 
+* Udemy Blazor Course:
+[https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 * https://docs.microsoft.com/en-us/aspnet/core/security/authorization/resourcebased?view=aspnetcore-3.1
+
+[back to top](#)
+
