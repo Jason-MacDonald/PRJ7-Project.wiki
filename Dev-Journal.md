@@ -297,7 +297,7 @@ The Original plan for this week was to continue developing the Blazor user inter
 #### Application
 Starting with the front end before moving to the back-end has provided a few advantages. The first one is the simplicity of testing that what I am working is actually working by quickly throwing it to the front end. 
 
-This has also helped me to get around the lack of debugging for the server side and breakpoints to step through the code doesn't work. I also receive error messages that mean very little to me so finding where the problem actually is can be quite difficult.
+This has also helped me to get around the lack of debugging for the server side as breakpoints to step through the code doesn't work. I also receive the occasional error message that means very little to me, so finding where the problem actually is can be quite difficult.
 
 #### Back-end
 While the front end development has been speedy and I'm tempted to say easy, the back-end wasn't so much. This really comes down to experience with .NET Core which was very limited if non existent prior to this project. I followed through a tutorial to get the base of the server up and running and feel as though I've only come away with a basic understanding of how everything is working.
