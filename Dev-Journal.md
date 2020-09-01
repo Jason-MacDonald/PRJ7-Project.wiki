@@ -5,6 +5,7 @@ WEEK:
 [4](#Week-Four)
 [5](#Week-Five)
 [6](#Week-Six)
+[7](#Week-Seven)
 
 # Week One 
 *26th Jul, 2020*
@@ -289,7 +290,7 @@ For this weeks meeting we discussed the difficulties I'm having with the design 
 [back to top](#)
 
 # Week Six
-*23rd Aug, 2020*
+*30 Aug, 2020*
 
 ### Progress
 The Original plan for this week was to continue developing the Blazor user interface. As creating test data was becoming rather cumbersome, I shifted to developing the back-end on the last day of last week. Most of this weeks progress is based on development of the communication between the applications server and database.
@@ -348,6 +349,44 @@ With a reasonable understanding of what the Blazor client required to communicat
 * Udemy Blazor Course:
 [https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 * https://docs.microsoft.com/en-us/aspnet/core/security/authorization/resourcebased?view=aspnetcore-3.1
+
+[back to top](#)
+
+UNDER CONSTRUCTION
+# Week Seven
+*6th Sep, 2020*
+
+### Progress
+
+#### Application
+
+#### Back-end 
+
+#### Database
+
+* Tidy up user interface.
+* Add image functionality to Chapters.
+* Tidy up code.
+* Continue researching and testing / developing resource based authorization.
+
+|Task|Time|
+|---|---|
+|Implementing User Projects functionality|2.5 hours|
+|Supervisor Meeting||
+|Updating Task Boards||
+|Journal Entry||
+|Total Hours|44 hours|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan Progress and Changes
+
+### Plan for the Following Week
+
+
+### Resources
 
 [back to top](#)
 
