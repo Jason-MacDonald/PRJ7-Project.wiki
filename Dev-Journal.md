@@ -339,6 +339,7 @@ As per the meeting I've also created a living timeline record in excel which kee
 With a reasonable understanding of what the Blazor client required to communicate with the applications server, development shifted to the back-end. Initially I intended the project to focus on the client for three weeks but only took just under a week to get most of the components relatively functional. I'm not sure how much of this to put against my previous learning in JavaScript web development frameworks and how much is due to the simplicity of Blazor.
 
 ### Plan for the Following Week
+* Create Play Page
 * Tidy up user interface.
 * Add image functionality to Chapters.
 * Tidy up code.
@@ -363,7 +364,7 @@ UNDER CONSTRUCTION
 #### Back-end 
 
 #### Database
-
+* Create Play Page
 * Tidy up user interface.
 * Add image functionality to Chapters.
 * Tidy up code.
