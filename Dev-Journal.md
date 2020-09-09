@@ -358,36 +358,56 @@ UNDER CONSTRUCTION
 *6th Sep, 2020*
 
 ### Progress
+The focus for week seven was to finish adding a number of functionality requirements and tidy up some areas of the application. I also wanted to continue researching and testing a resource based authorization system.
 
 #### Application
+At this stage, many application functions had been implemented but not propagated to other area of the application. For instance, the image functionality was up and running for the main adventure editing but not individual chapter editing. My first goal was to reuse the functionality in each area. 
+
+I also added the actual adventure page and system which only required retrieval of information and navigation between different parts of the adventure. 
+
+Some temporary data has also been added for the home page. I had left the design of the home page empty until now as it will eventually be a summary of the application as a whole.
 
 #### Back-end 
+I continued researching resource-based authentication for a Blazor web assembly project. The more I researched the deeper I was finding myself in the .NET libraries. It is likely as this aspect will not be fully developed for this project prior to its delivery. This does not place any limits on the functionality available for the application but does raise some security issues. 
+
+Several Retrieval methods were also created for to retrieve the main adventure which required a DTO and a new endpoint. I also needed to create full CRUD functionality for UserProjects for the MyProjects page and UserFavourites for the MyLibrary page. 
 
 #### Database
-* Create Play Page
-* Tidy up user interface.
-* Add image functionality to Chapters.
-* Tidy up code.
-* Continue researching and testing / developing resource based authorization.
+Only minor changes made to the database this week.
+
+#### Other
+I also completed some general maintenance of the code this week, although the main refactoring and code analysis will occur during integration and testing phase. I've also started to adjust the views to be responsive to device size.
+
+I was also able to use the current authorization system to direct users (change view contents) to a login page when the user is attempting to access a page while not logged in.
 
 |Task|Time|
 |---|---|
 |Implementing User Projects functionality|2.5 hours|
-|Supervisor Meeting||
-|Updating Task Boards||
-|Journal Entry||
-|Total Hours|44 hours|
+|Image functionality added to Chapter editing|2 hours|
+|Main Play page construction and functionality|3 hours|
+|Home Page Construction (static)|1.5 hours|
+|Redirect to login|1.5 hours|
+|General Commenting / Tidy|2 hours|
+|Resource Based Authorization Research|4 hours|
+|Supervisor Meeting|1.5 hours|
+|Updating Task Boards|1 hour|
+|Journal Entry|1 hour|
+|Total Hours|20 hours|
 
 ### Issues and Fixes
+Resource Based Authorization issues continued from previous week. Continuing research.
 
 ### Supervisor Meeting
+This week meeting was mostly discussing the project itself, the technologies it was using, and of course the difficulty I'm having with understanding the authentication and authorization system provided for Microsoft ASP.NET Core. 
 
 ### Plan Progress and Changes
+Development has switched to a more component scoped process. Working on the front-end, back-end and database requirements for a single piece of functionality at the same time.
 
 ### Plan for the Following Week
-
+--
 
 ### Resources
+--
 
 [back to top](#)
 
