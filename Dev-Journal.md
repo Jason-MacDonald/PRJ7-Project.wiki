@@ -358,27 +358,28 @@ UNDER CONSTRUCTION
 *6th Sep, 2020*
 
 ### Progress
-The focus for week seven was to finish adding a number of functionality requirements and tidy up some areas of the application. I also wanted to continue researching and testing a resource based authorization system.
+The focus for week seven was to finish adding a number of requirement functionalities and tidy up several areas of the application. I also wanted to continue researching and testing a resource based authorization system.
 
 #### Application
-At this stage, many application functions had been implemented but not propagated to other area of the application. For instance, the image functionality was up and running for the main adventure editing but not individual chapter editing. My first goal was to reuse the functionality in each area. 
+At this stage, many application functions have been implemented but not propagated to other areas of the application. For instance, the image functionality was up and running for the main adventures editing but not individual chapter editing. My first goal was to introduce those functionalities in each area they are required. 
 
-I also added the actual adventure page and system which only required retrieval of information and navigation between different parts of the adventure. 
+I also added the adventure page and system which required retrieval of information and navigation between different parts of the adventure. 
 
-Some temporary data has also been added for the home page. I had left the design of the home page empty until now as it will eventually be a summary of the application as a whole.
+Temporary data has been added for the home page. I had left the design of the home page empty until now as it will eventually be a summary of the application as a whole.
 
 #### Back-end 
-I continued researching resource-based authentication for a Blazor web assembly project. The more I researched the deeper I was finding myself in the .NET libraries. It is likely as this aspect will not be fully developed for this project prior to its delivery. This does not place any limits on the functionality available for the application but does raise some security issues. 
+I continued researching resource-based authentication for a Blazor web assembly project. The more I researched the deeper I was finding myself in the .NET libraries. It is likely this aspect will not be fully developed for this project prior to its delivery. This does not place any limits on the functionality available for the application but does raise some security issues. 
 
-Several Retrieval methods were also created for to retrieve the main adventure which required a DTO and a new endpoint. I also needed to create full CRUD functionality for UserProjects for the MyProjects page and UserFavourites for the MyLibrary page. 
+Full CRUD functionality was created for UserProjects (MyProjects page) and UserFavourites (MyLibrary page). 
+Several Retrieval methods were also created to retrieve the playable adventure which required a DTO and a new endpoint.
 
 #### Database
 Only minor changes made to the database this week.
 
 #### Other
-I also completed some general maintenance of the code this week, although the main refactoring and code analysis will occur during integration and testing phase. I've also started to adjust the views to be responsive to device size.
+I completed some general maintenance of the code this week, although the main refactoring and code analysis will occur during integration and testing phase. I've also started to adjust the views to be responsive to device size.
 
-I was also able to use the current authorization system to direct users (change view contents) to a login page when the user is attempting to access a page while not logged in.
+The current authorization system can now direct users (change view contents) to a login page when the user is attempting to access a page while not logged in.
 
 |Task|Time|
 |---|---|
@@ -398,13 +399,14 @@ I was also able to use the current authorization system to direct users (change 
 Resource Based Authorization issues continued from previous week. Continuing research.
 
 ### Supervisor Meeting
-This week meeting was mostly discussing the project itself, the technologies it was using, and of course the difficulty I'm having with understanding the authentication and authorization system provided for Microsoft ASP.NET Core. 
+This week meeting was mostly discussing the application itself, the technologies it was using, and of course the difficulty I'm having with understanding the authentication and authorization system provided for Microsoft ASP.NET Core. 
 
 ### Plan Progress and Changes
 Development has switched to a more component scoped process. Working on the front-end, back-end and database requirements for a single piece of functionality at the same time.
 
 ### Plan for the Following Week
---
+* Ensure edge cases are handled appropriately.
+* Begin using Issue system within GitHub.
 
 ### Resources
 --
