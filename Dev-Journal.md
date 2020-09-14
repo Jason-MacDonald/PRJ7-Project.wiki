@@ -407,9 +407,7 @@ Development has switched to a more component scoped process. Working on the fron
 ### Plan for the Following Week
 * Ensure edge cases are handled appropriately.
 * Begin using Issue system within GitHub.
-
-### Resources
---
+* Continued Resource-Based Authorization Research or alternative.
 
 [back to top](#)
 
