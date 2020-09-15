@@ -411,9 +411,7 @@ Development has switched to a more component scoped process. Working on the fron
 
 [back to top](#)
 
-UNDER CONSTRUCTION
-
-# Week Seven
+# Week Eight
 *13th Sep, 2020*
 
 ### Progress
