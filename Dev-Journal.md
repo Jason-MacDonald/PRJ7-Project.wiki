@@ -6,6 +6,7 @@ WEEK:
 [5](#Week-Five)
 [6](#Week-Six)
 [7](#Week-Seven)
+[8](#Week-Eight)
 
 # Week One 
 *26th Jul, 2020*
@@ -353,7 +354,6 @@ With a reasonable understanding of what the Blazor client required to communicat
 
 [back to top](#)
 
-UNDER CONSTRUCTION
 # Week Seven
 *6th Sep, 2020*
 
@@ -411,3 +411,54 @@ Development has switched to a more component scoped process. Working on the fron
 
 [back to top](#)
 
+UNDER CONSTRUCTION
+
+# Week Seven
+*13th Sep, 2020*
+
+### Progress
+Progress for this week was limited to tidying up code and adding an adventure details page. Lack of an adventure page was pure oversight during the design phase. This is one area where team work would benefit development as ideas can be bounced off each other and several of the oversights raised so far during the project may have been caught in the initial design phase.
+
+This week is low on hours as I was also working on another assignment which is approaching it's due date.  
+
+#### Application
+I have started working on error catching and handling, and also fixing up small user experience issues.
+
+#### Back-end 
+I have had several attempts at implementing resource based authorization with limited success. This is well document for server side Blazor but I have been unable to helpful documentation as it doesn't seem to distinguish between Blazor Web Assembly and Blazor Server side, but does not work the same in both Blazor models.
+
+Part of the issue is limited documentation but also limited experience with .NET packages. Someone who has more experience with some of these packages would probably have no difficulty piecing it all together. They may have all the puzzle pieces ready to be put together where as I'm still trying to work out the puzzle pieces. 
+
+#### Database
+No changes to the database schema.
+
+#### Other
+
+|Task|Time|
+|---|---|
+|Adventure Details Page |1.5 hours|
+|General Commenting / Tidy|2 hours|
+|Error Handling|2 hours|
+|Resource Based Authorization|3 hours|
+|Supervisor Meeting|1 hour|
+|Updating Task Boards|30 minutes|
+|Journal Entry|1 hour|
+|Total Hours|11 hours|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+The main outcome for this weeks supervisor meeting was to assess the lack of progress with the resource based authorization and the options for moving forward. I found myself trying to uncover and understand a range of different packaged which all work together to provide authorization and authentication. Each package takes some time to understand and add to the project. The sheer number of packages required is making the system complex and hard to follow what is actually doing what.
+
+### Plan Progress and Changes
+The original projects plan allotted 3 weeks for front end development and one week for back end development with an additional week of general development. This has ultimately switched where the front end Blazor client took one week to prototype and the back end has taken the remaining four weeks. 
+
+### Plan for the Following Week
+* Try not to pull my hair out over resource based authorization.
+* Continue error handling.
+
+### Notes
+
+### Resources
+
+[back to top](#)
