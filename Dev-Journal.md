@@ -7,6 +7,7 @@ WEEK:
 [6](#Week-Six)
 [7](#Week-Seven)
 [8](#Week-Eight)
+[9](#Week-Nine)
 
 # Week One 
 *26th Jul, 2020*
@@ -455,8 +456,48 @@ The original projects plan allotted 3 weeks for front end development and one we
 * Try not to pull my hair out over resource based authorization.
 * Continue error handling.
 
-### Notes
+[back to top](#)
 
-### Resources
+# Week Nine
+*20th Sep, 2020*
+
+### Progress 
+Week Nine was focused on error handling, fixing up some UX related issues and minor bug fixing.
+
+#### Application
+The project has error handling for all crud functionality. There are two responses whenever an error is handled. The base exception messages and a general error message are logged to the console.
+
+A separate back button was implemented on a range of project editing pages as using the browser back navigation was causing some unwanted results. This was simple to implement using the navigation manager but JavaScript frameworks often provide a more comprehensive navigation system to interact with the browser navigation, for example, removing a recorded page from the navigation stack and other manipulations. 
+
+I also fixed an issue with links that did not have a target set. Currently when playing an adventure links without a target will notify the user that no target has been set. A good place to handle a check for broken links would be when releasing an adventure. This could check that each link in an adventure has a target set before publishing the adventure.     
+
+#### Back-end 
+No changes to the back-end server.
+
+#### Database
+No changes to the database schema.
+
+|Task|Time|
+|---|---|
+|Error handling cont.|1 hour|
+|UX Improvements |2.5 hours|
+|General Commenting / Tidy|2 hours|
+|Validation Research and Implementation|2 hours|
+|Supervisor Meeting|1 hour|
+|Updating Task Boards|30 minutes|
+|Journal Entry|1 hour|
+|Total Hours|10 hours|
+
+### Issues and Fixes
+Have set the resource based authorization aside for the project.
+
+### Supervisor Meeting
+This weeks meeting was based mostly around the idea of deployment. I haven't looked into deployment yet but Matthias had some good suggestions and revealed some issues that I may encounter. Deployment will be handled over the week after the mid term break and may only amount to knowledge of what can be achieved rather than a deployed application test.
+
+### Plan for the Following Week
+* Next week will be used to apply more validation to inputs and also begin looking at the report as there is a seminar near the end of the week based around report writing.
+
+### Notes
+Hours have been a little low over the last few weeks as a separate project required some attention. 
 
 [back to top](#)
