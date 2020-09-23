@@ -435,14 +435,14 @@ No changes to the database schema.
 
 |Task|Time|
 |---|---|
-|Adventure Details Page |1.5 hours|
-|General Commenting / Tidy|2 hours|
+|Adventure Details Page |2.5 hours|
+|General Commenting / Tidy|3 hours|
 |Error Handling|2 hours|
 |Resource Based Authorization|3 hours|
 |Supervisor Meeting|1 hour|
 |Updating Task Boards|30 minutes|
 |Journal Entry|1 hour|
-|Total Hours|11 hours|
+|Total Hours|13 hours|
 
 ### Issues and Fixes
 
@@ -479,14 +479,14 @@ No changes to the database schema.
 
 |Task|Time|
 |---|---|
-|Error handling cont.|1 hour|
-|UX Improvements |2.5 hours|
+|Error handling cont.|2.5 hours|
+|UX Improvements |3.5 hours|
 |General Commenting / Tidy|2 hours|
 |Validation Research and Implementation|2 hours|
 |Supervisor Meeting|1 hour|
 |Updating Task Boards|30 minutes|
 |Journal Entry|1 hour|
-|Total Hours|10 hours|
+|Total Hours|12.5 hours|
 
 ### Issues and Fixes
 Have set the resource based authorization aside for the project.
