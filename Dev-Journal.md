@@ -153,7 +153,7 @@ The competitive analysis has likely been the most beneficial section which resul
 |Design Brief|8 hours|
 |Wire-frames|4 hours|
 |Journal Entry|1 hour|
-|Total Hours|11 hours|
+|Total Hours|13 hours|
 
 ### Issues and Fixes
 I was unwell over the weekend so wasn't able to complete as much of the design brief as I had hoped. I started looking into visual paradigms wire-frame tool as it required a little less concentration and would be required the following week. 
