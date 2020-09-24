@@ -501,3 +501,33 @@ This weeks meeting was based mostly around the idea of deployment. I haven't loo
 Hours have been a little low over the last few weeks as a separate project required some attention. 
 
 [back to top](#)
+
+UNDER CONSTRUCTION
+# Week Ten
+*27th Sep, 2020*
+
+### Progress 
+
+#### Application    
+
+#### Back-end 
+
+#### Database
+
+|Task|Time|
+|---|---|
+|Report Writing Class|1.5 hours|
+|Supervisor Meeting|1 hour|
+|Updating Task Boards|30 minutes|
+|Journal Entry|1 hour|
+|Total Hours|12.5 hours|
+
+### Issues and Fixes
+
+### Supervisor Meeting
+
+### Plan for the Following Week
+
+### Notes
+
+[back to top](#)
