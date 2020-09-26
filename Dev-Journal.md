@@ -507,27 +507,48 @@ UNDER CONSTRUCTION
 *27th Sep, 2020*
 
 ### Progress 
+Week ten was set aside to research and implement input validation and undertaking manual unit testing.
 
-#### Application    
+##### Input Validation
+Blazor uses a simple annotation system for input validation on the front end. There are a number of 'attributes' that can simply be added to the declarations in the data classes, for example:
+* adding [required] to a variables declaration will only allow a form to be submitted if there is data in the input.
+* adding [StringLength(100)]] will only allow a form to be submitted if the input string length is less than 100 characters.
+This system also allows a custom error message to be displayed within the annotation, for example [StringLength(100, ErrorMessage = "Description too long")] will not be submitted and display the error message under the input. 
 
-#### Back-end 
+##### Unit Testing
+Manual Unit Testing is where individual components are tested. The idea is to narrow the focus to one part of the software and make sure it works as expected. I took a very basic approach to testing which required a component test to be added to the git hub testing project board. Each component was written up with a range of functionalities in a checkbox list.  
 
-#### Database
+### Report
+We also started looking at the report this week and progressed with the report structure, including new headings for additional sections and snippets of information. We also attended a two hour class on report writing. I feel like I have a reasonable understanding of what is required in terms of content and format and have a lot of content for the 15000 word limit. 
+
+I am initially going to attempt a two column report and then get some feedback on the layout to make sure it is appropriate. I have read through several academic papers over the last few years and often find this layout to be the easiest to read. I also feel this will force me to narrow down the size of images / tables due to the size constraints to ensure I provide focused images which I can then link to larger images or tables at the end of the report.  
 
 |Task|Time|
 |---|---|
-|Report Writing Class|1.5 hours|
+|Markdown|4 hours|
+|Testing and bug fixes|4 hours|
+|Issue (bug, improvement) Project Board|2  hours|
+|Report Writing Class|2 hours|
 |Supervisor Meeting|1 hour|
 |Updating Task Boards|30 minutes|
 |Journal Entry|1 hour|
-|Total Hours|12.5 hours|
+|Total Hours||
 
 ### Issues and Fixes
+I have been quite lucky over the course of the project where issues were often able to be fixed without too much effort. Blazor has been setup to do much of the hard stuff for the developer and ASP.NET Core builds on many years of existence which means there is a lot of helpful documentation. This has fallen over on a few occasions though where the connection between the two hasn't yet been documented or fully developed. Most notably ofcourse, the resource based authorization. 
 
 ### Supervisor Meeting
+This weeks supervisor meeting was focused on the Report Writing. Some of the takeaways included:
+* Narrative source (1st, 2nd, 3rd person)
+* Image and table integration (Not a wall of text)
+* Report structure
+
+We also discussed some of the content ideas such as a paradigm discussion (paradigm breakdown?), SDLC usefulness, diagraming issues, and ensuring both positive and negative aspects are discussed in the report. 
 
 ### Plan for the Following Week
+I have calculated up the hours completed so far which are a little behind the original plan. This will require work to continue over the holidays which I had originally planned to require less hours.
 
-### Notes
+There are a few UX improvements that I can add however it should be noted that this will sit outside of the testing and integration phase of the SDLC.
+This week for example, I began working on a markdown input and display for adventure and chapter descriptions which allow the user to add a limited amount of style but importantly included paragraph breaks to format the information better.
 
 [back to top](#)
