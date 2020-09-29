@@ -8,7 +8,7 @@ WEEK:
 [7](#Week-Seven)
 [8](#Week-Eight)
 [9](#Week-Nine)
-[9](#Week-Ten)
+[10](#Week-Ten)
 
 # Week One 
 *26th Jul, 2020*
