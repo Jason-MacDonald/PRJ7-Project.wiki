@@ -8,6 +8,7 @@ WEEK:
 [7](#Week-Seven)
 [8](#Week-Eight)
 [9](#Week-Nine)
+[9](#Week-Ten)
 
 # Week One 
 *26th Jul, 2020*
@@ -521,7 +522,10 @@ Manual Unit Testing is where individual components are tested. The idea is to na
 ### Report
 We also started looking at the report this week and progressed with the report structure, including new headings for additional sections and snippets of information. We also attended a two hour class on report writing. I feel like I have a reasonable understanding of what is required in terms of content and format and have a lot of content for the 15000 word limit. 
 
-I am initially going to attempt a two column report and then get some feedback on the layout to make sure it is appropriate. I have read through several academic papers over the last few years and often find this layout to be the easiest to read. I also feel this will force me to narrow down the size of images / tables due to the size constraints to ensure I provide focused images which I can then link to larger images or tables at the end of the report.  
+I am initially going to attempt a two column report and then get some feedback on the layout to make sure it is appropriate. I have read through several academic papers over the last few years and often find this layout to be the easiest to read. I also feel this will force me to narrow down the size of images / tables due to the size constraints to ensure I provide focused images which I can then link to larger images or tables at the end of the report. 
+
+##### Other
+I also took the opportunity to improve several aspects of the project by introducing a toast notification system and a bootstrap confirmation modal to replace the simple window notifications. Creating a modal allowed me to use Blazor's @ref directive which allows components to be referenced in code, and the toast notification allowed me to trial using a blazor library. 
 
 |Task|Time|
 |---|---|
@@ -529,10 +533,14 @@ I am initially going to attempt a two column report and then get some feedback o
 |Testing and bug fixes|4 hours|
 |Issue (bug, improvement) Project Board|2  hours|
 |Report Writing Class|2 hours|
+|Confirmation Modal (@ref)|1.5 hours|
+|Image bug fix (Not showing when uploaded second time)|1.5 hours|
+|Improvement- Blazored Toast|3 hours|
+|Test Content|2 hours|
 |Supervisor Meeting|1 hour|
 |Updating Task Boards|30 minutes|
 |Journal Entry|1 hour|
-|Total Hours||
+|Total Hours|22.5 hours|
 
 ### Issues and Fixes
 I have been quite lucky over the course of the project where issues were often able to be fixed without too much effort. Blazor has been setup to do much of the hard stuff for the developer and ASP.NET Core builds on many years of existence which means there is a lot of helpful documentation. This has fallen over on a few occasions though where the connection between the two hasn't yet been documented or fully developed. Most notably ofcourse, the resource based authorization. 
