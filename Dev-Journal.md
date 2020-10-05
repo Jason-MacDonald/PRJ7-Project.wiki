@@ -584,8 +584,15 @@ This week for example, I began working on a markdown input and display for adven
 
 |Task|Time|
 |---|---|
+|Publishing Functionality|2 hours|
+|Account Info Bug Fix|30 minutes|
+|Email and Password Validation (regex)| 1.5 hours|
+|Component Refactoring|8 hours|
+|Error messaging (IToastService)|2 hours|
+|Responsive Design Modifications|3.5 hours|
+|Report|4 hours|
 |Journal Entry|1 hour|
-|Total Hours|16.5 hours|
+|Total Hours|22.5 hour|
 
 ### Issues and Fixes
 
