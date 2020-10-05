@@ -579,32 +579,44 @@ This week for example, I began working on a markdown input and display for adven
 *4th Oct, 2020*
 
 ### Progress
+The first week of the holidays was focused on tidying up the application as the following week would be focused on deployment of the application. The first step was to cover one of the design brief requirements which was to provide users with the ability to publish and unpublish adventures. This required some minor changes to the adventure controller to only return published adventure to the store and user library. Then button functionlaity was added to the adventure card.
 
-#### Design
+Testing of the application required working through the manual tests created last week. There were several minor bugs which needed fixing along the way. One of the bigger issues was the account information which would show on first render but then wouldn't show on navigation to the account panel.
+As part of the edge case testing, toast messages were added to respond to the user to handle edge cases.
+
+Another focus for this week was to look at parts of the application that could be refactored to achieve cleaner code and enhance component reusability. The biggest change here was to the adventure card which was around 350 lines of code. I was able to pull out and create separate button controls which included their own functionality and could be added and function reasonably independently from parent components as they only required an adventure parameter to be passed to it. With the adventure card now at under 80 lines of code it is far easier to follow and the buttons can now be used in a range of areas. 
+
+I am also considering changing the adventure card to three separate cards for the three different pages they are used on. They currently all use the same adventure card component and then have to check what page it is on and decide what buttons should be shown. Separate cards would remove these logic checks although it would undo some of the reusability. I feel that making the system easier to follow and manage for developers would be better than forcing reusability in this case.   
+
+I also spent some time working on the responsive design and also started removing some of the simple bootstrap helpers (padding / margin) from the main code and created css classes. This cleans the code up by removing the styling from the components.
+
+To finish off the week I started looking into deployment to see what was available. It looks like the two main options are to deploy to Azure cloud services or to deploy using IIS. Azure looks like it has been well designed to deploy easily however it does cost. IIS is basically turning my laptop into a web server which is the likely option to take for the project.
+
+I also met with a fellow student and we had a look at the previous years project posters. We talked a little about the things we might end up putting on our poster and also had a look at some of the templates available on Power Point. It's a bit early to be thinking about the poster but it was something we could look at together while we had the opportunity.
 
 |Task|Time|
 |---|---|
-|Publishing Functionality|2 hours|
-|Account Info Bug Fix|30 minutes|
+|Publishing Functionality|4 hours|
+|Testing and Bug Fixes|6 hours|
+|Account Info Bug Fix|1 hour|
+|Error messaging (IToastService)|2 hours|
+|Visual Studio Issue|2 hours|
 |Email and Password Validation (regex)| 1.5 hours|
 |Component Refactoring|8 hours|
-|Error messaging (IToastService)|2 hours|
 |Responsive Design Modifications|3.5 hours|
 |Initial Deployment Research|4 hours|
-|Testing and Bug Fixes|6 hours|
-|Visual Studio Issue|1 hour|
 |Poster Research|2 hours|
 |Report|4 hours|
 |Journal Entry|1 hour|
-|Total Hours|35.5 hour|
+|Total Hours|38.5 hour|
 
 ### Issues and Fixes
+I had one rather annoying issue this week where the application would crash when logging in with a certain user but would work fine with others. After a couple of hours of searching for answers, I ended up restarting Visual Studio and the issue was gone. I haven't been able to recreate the issue and am hoping that it was something in visual studio that broke but was fixed when restarting.  
+
+Another issue that took some time to get working was password validation using a regular expression (regex). For some reason, visual studio did not want to accept what I had put in as an acceptable regex. Again this was solved by restarting Visual Studio.
 
 ### Plan for the Following Week
-
-### Notes
-
-### Resources
+* Next week is set aside to work on deployment. I am still below the required hours however so will be continuing to improve that application in a range of areas as well and also continue drafting the report. 
 
 [back to top](#)
 
