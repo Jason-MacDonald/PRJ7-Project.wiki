@@ -230,6 +230,8 @@ Begin development on the user interface of the application.
 
 [back to top](#)
 
+---
+
 # Week Five
 *23rd Aug, 2020*
 
@@ -291,6 +293,8 @@ For this weeks meeting we discussed the difficulties I'm having with the design 
 [https://www.udemy.com/course/programming-in-blazor-aspnet-core/](https://www.udemy.com/course/programming-in-blazor-aspnet-core/)
 
 [back to top](#)
+
+---
 
 # Week Six
 *30 Aug, 2020*
@@ -356,6 +360,8 @@ With a reasonable understanding of what the Blazor client required to communicat
 
 [back to top](#)
 
+---
+
 # Week Seven
 *6th Sep, 2020*
 
@@ -413,6 +419,8 @@ Development has switched to a more component scoped process. Working on the fron
 
 [back to top](#)
 
+---
+
 # Week Eight
 *13th Sep, 2020*
 
@@ -459,6 +467,8 @@ The original projects plan allotted 3 weeks for front end development and one we
 
 [back to top](#)
 
+---
+
 # Week Nine
 *20th Sep, 2020*
 
@@ -503,7 +513,8 @@ Hours have been a little low over the last few weeks as a separate project requi
 
 [back to top](#)
 
-UNDER CONSTRUCTION
+---
+
 # Week Ten
 *27th Sep, 2020*
 
@@ -560,3 +571,29 @@ There are a few UX improvements that I can add however it should be noted that t
 This week for example, I began working on a markdown input and display for adventure and chapter descriptions which allow the user to add a limited amount of style but importantly included paragraph breaks to format the information better.
 
 [back to top](#)
+
+---
+
+# Week One 
+*4th Oct, 2020*
+
+### Progress
+
+#### Design
+
+|Task|Time|
+|---|---|
+|Journal Entry|1 hour|
+|Total Hours|16.5 hours|
+
+### Issues and Fixes
+
+### Plan for the Following Week
+
+### Notes
+
+### Resources
+
+[back to top](#)
+
+---
