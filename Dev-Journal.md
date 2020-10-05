@@ -590,10 +590,13 @@ This week for example, I began working on a markdown input and display for adven
 |Component Refactoring|8 hours|
 |Error messaging (IToastService)|2 hours|
 |Responsive Design Modifications|3.5 hours|
-|Initial Deployment Research|2 hours|
+|Initial Deployment Research|4 hours|
+|Testing and Bug Fixes|6 hours|
+|Visual Studio Issue|1 hour|
+|Poster Research|2 hours|
 |Report|4 hours|
 |Journal Entry|1 hour|
-|Total Hours|24.5 hour|
+|Total Hours|35.5 hour|
 
 ### Issues and Fixes
 
