@@ -629,24 +629,31 @@ Another issue that took some time to get working was password validation using a
 ### Progress
 This week was all about deployment. I had a little extra time as the whole week was set aside to work on deployment and it only took a couple days. (It should of taken an hour or two, see the issues section below...). 
 
+##### Deployment
+Visual Studio includes a publishing tool which makes publishing a blazor web assembly app very straight forward. For the project I chose to deploy using Internet Information Services. This allows a website to be served from my computer although cloud service options through Azure require very similar publishing steps. 
+
 With the site hosted online I was able to connect to it with my phone and look at the actual result of the responsive design. This required a bit of tweaking and a republishing. 
 
+I also had some issues with my first attempt at migrating the database. I set up automatic migration of the database but didn't create a new migration just before publishing. This meant there were a few changes I made to the database that weren't in the migration. Now that it is published I need to remember to update the main database whenever I make a change. I then manually inserted the data from the development project. This was simple but took a bit of time. Luckily visual study object manager allowed me to generate the code and it was a matter of copying it, pasting it and running it.
+
+##### CSS
 I also spent some time removing more of the bootstrap helper classes into the CSS file. This helps make the code easier to read and also allow quick manipulation of the css. For example, when changing the component code directly, the application needs to be stopped and started to be able to see the results. Changing the css code however, can be seen by refreshing the application.
 
 I'm in two minds about css for a component based architecture. Something I found using the svelte framework was that css was very easy to manage as it was also within the component (within a style section). This makes the component fully functional on its own and I personally found this really helpful managing styles. Blazor has a package called BlazorStyled which adds this functionality. Because my component scripts are shrinking during refactoring (separating out components) I am thinking of adding this to see how it works.
 
-I personally like the idea of a self sufficient conponent but it does go against a lot of our learning from Object Oriented Programming (OOP) which tells us to separate the concerns (visual, logical etc).
-
-### Deployment
-Visual Studio includes a publishing tool which makes publishing a blazor web assembly app very straight forward. For the project I chose to deploy using Internet Information Services. This allows a website to be served from my computer although cloud service options through Azure require very similar publishing steps. 
+I personally like the idea of a self sufficient component but it does go against a lot of our learning from Object Oriented Programming (OOP) which tells us to separate the concerns (visual, logical etc).
 
 |Task|Time|
 |---|---|
-|Deployment Research|4 hours|
+|Deployment Research|6 hours|
+|Database Setup|2 hours|
+|Responsive Tweaking|2 hours|
+|CSS refactoring|2 hours|
+|Blazor Styled Research|1 hour|
 |IIS Deployment|4 hours|
 |Report|4 hours|
 |Journal Entry|1 hour|
-|Total Hours|13 hours|
+|Total Hours|22 hours|
 
 ### Issues and Fixes
 I had one major issue based around the database connection string. Mu understanding was that the application was attempting to connect using Mixed Authentication, but for some reason it needs Trusted_Connection set to true in the connection string which is required to connect using windows login. It took me a few hours to figure this out which was a bit disappointing as deployment is actually a very simple process. 
