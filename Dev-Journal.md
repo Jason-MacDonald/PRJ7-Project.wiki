@@ -10,6 +10,7 @@ WEEK:
 [9](#Week-Nine)
 [10](#Week-Ten)
 [11](#Week-Eleven)
+[12](#Week-Twelve)
 
 # Week One 
 *26th Jul, 2020*
@@ -617,6 +618,43 @@ Another issue that took some time to get working was password validation using a
 
 ### Plan for the Following Week
 * Next week is set aside to work on deployment. I am still below the required hours however so will be continuing to improve that application in a range of areas as well and also continue drafting the report. 
+
+[back to top](#)
+
+---
+
+# Week Twelve
+*11th Oct, 2020*
+
+### Progress
+This week was all about deployment. I had a little extra time as the whole week was set aside to work on deployment and it only took a couple days. (It should of taken an hour or two, see the issues section below...). 
+
+With the site hosted online I was able to connect to it with my phone and look at the actual result of the responsive design. This required a bit of tweaking and a republishing. 
+
+I also spent some time removing more of the bootstrap helper classes into the CSS file. This helps make the code easier to read and also allow quick manipulation of the css. For example, when changing the component code directly, the application needs to be stopped and started to be able to see the results. Changing the css code however, can be seen by refreshing the application.
+
+I'm in two minds about css for a component based architecture. Something I found using the svelte framework was that css was very easy to manage as it was also within the component (within a style section). This makes the component fully functional on its own and I personally found this really helpful managing styles. Blazor has a package called BlazorStyled which adds this functionality. Because my component scripts are shrinking during refactoring (separating out components) I am thinking of adding this to see how it works.
+
+I personally like the idea of a self sufficient conponent but it does go against a lot of our learning from Object Oriented Programming (OOP) which tells us to separate the concerns (visual, logical etc).
+
+### Deployment
+Visual Studio includes a publishing tool which makes publishing a blazor web assembly app very straight forward. For the project I chose to deploy using Internet Information Services. This allows a website to be served from my computer although cloud service options through Azure require very similar publishing steps. 
+
+|Task|Time|
+|---|---|
+|Deployment Research|4 hours|
+|IIS Deployment|4 hours|
+|Report|4 hours|
+|Journal Entry|1 hour|
+|Total Hours|13 hours|
+
+### Issues and Fixes
+I had one major issue based around the database connection string. Mu understanding was that the application was attempting to connect using Mixed Authentication, but for some reason it needs Trusted_Connection set to true in the connection string which is required to connect using windows login. It took me a few hours to figure this out which was a bit disappointing as deployment is actually a very simple process. 
+
+I also had an issue with Visual studios publishing tool generating the wrong configuration file. Searching online allowed me to find that the publishing tool was generating a Blazor Server Project config instead of a Blazor Web Assembly project. It appears that this issue/bug is on the Blazor teams plans for its next release.
+
+### Plan for the Following Week
+After this week I will be focusing mostly on the report. Currently at around three thousand words and I haven't really covered much so I will need to make sure I am being concise and focused.  
 
 [back to top](#)
 
