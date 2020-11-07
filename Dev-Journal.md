@@ -681,7 +681,7 @@ The unfortunate reality from here is that Blazor has not been overly adopted by 
 
 I'm happy with the results of both the project and the report although the application would still require a lot of work to transition from a prototype to a released application. I do have a personal project in mind which is actually smaller than the one produced for the project but didn't seem wide ranging enough for the project itself. I look forward to tackling it and will likely take a more agile approach to development but still using the same or similar technology.
 
-A big thanks to my supervisor Matthias for his guidance and support during the project.
+A big thanks to my supervisor Matthias for his guidance and support during the project. 
    
 
 [back to top](#)
