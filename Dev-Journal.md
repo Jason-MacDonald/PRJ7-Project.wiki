@@ -671,4 +671,17 @@ After this week I will be focusing mostly on the report. Currently at around thr
 # Final Blog
 *1st Nov, 2020*
 
+This will just be a quick final blog to end the development phase of the project.
+
+The past few months have been an interesting journey into the world of Blazor and .NET web development. Mostly positive results with a few speed bumps along the way. Probably the biggest disappointment was the failure to implement imperative authorization on the back-end server, but I'm not giving up on it just yet. I have a smaller project where I look at tackling .NET Framework Core again to really dig into the technology.
+
+I found Blazor to be a really interesting framework to experiment with and I look forward to seeing how it progresses. I see a Blazor Mobile framework for mobile apps is currently in the pipeline and feel that will open a whole new range of opportunities for Blazor.
+
+The unfortunate reality from here is that Blazor has not been overly adopted by the industry yet (or at least the available Blazor related jobs advertised on Trademe is relatively small.) and finding work in the industry using the technology might be slim pickings.
+
+I'm happy with the results of both the project and the report although the application would still require a lot of work to transition from a prototype to a released application. I do have a personal project in mind which is actually smaller than the one produced for the project but didn't seem wide ranging enough for the project itself. I look forward to tackling it and will likely take a more agile approach to development but still using the same or similar technology.
+
+A big thanks to my supervisor Matthias for his guidance and support during the project.
+   
+
 [back to top](#)
