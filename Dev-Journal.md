@@ -11,6 +11,7 @@ WEEK:
 [10](#Week-Ten)
 [11](#Week-Eleven)
 [12](#Week-Twelve)
+[F](#Final-Blog)
 
 # Week One 
 *26th Jul, 2020*
@@ -661,8 +662,13 @@ I had one major issue based around the database connection string. Mu understand
 I also had an issue with Visual studios publishing tool generating the wrong configuration file. Searching online allowed me to find that the publishing tool was generating a Blazor Server Project config instead of a Blazor Web Assembly project. It appears that this issue/bug is on the Blazor teams plans for its next release.
 
 ### Plan for the Following Week
-After this week I will be focusing mostly on the report. Currently at around three thousand words and I haven't really covered much so I will need to make sure I am being concise and focused.  
+After this week I will be focusing mostly on the report. Currently at around three thousand words and I haven't really covered much so I will need to make sure I am being concise and focused. There will be one further blog at the conclusion of the report to complete the project.  
 
 [back to top](#)
 
 ---
+
+# Final Blog
+*1st Nov, 2020*
+
+[back to top](#)
